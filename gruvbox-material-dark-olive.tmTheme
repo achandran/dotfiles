@@ -51,9 +51,37 @@
 		</dict>
 		<dict>
 			<key>name</key>
-			<string>Strings</string>
+			<string>Codex footer model</string>
+			<key>scope</key>
+			<string>entity.name.type</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#D8A657</string>
+				<key>background</key>
+				<string>#32302F</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>Codex footer directory</string>
 			<key>scope</key>
 			<string>string</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#7DAEA3</string>
+				<key>background</key>
+				<string>#32302F</string>
+			</dict>
+		</dict>
+		<!-- The footer looks up single scopes. Nested code and document
+		     scopes keep their own string and type colors. -->
+		<dict>
+			<key>name</key>
+			<string>Strings</string>
+			<key>scope</key>
+			<string>source string, text string</string>
 			<key>settings</key>
 			<dict>
 				<key>foreground</key>
@@ -79,7 +107,7 @@
 			<key>name</key>
 			<string>Types and classes</string>
 			<key>scope</key>
-			<string>entity.name.type, entity.name.class, support.type, support.class</string>
+			<string>source entity.name.type, text entity.name.type, entity.name.class, support.type, support.class</string>
 			<key>settings</key>
 			<dict>
 				<key>foreground</key>
