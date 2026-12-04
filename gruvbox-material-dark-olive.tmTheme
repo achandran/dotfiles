@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<!-- Standalone foregrounds supply the Codex thread palette. Scope backgrounds
+     keep other colors in syntax highlighting and out of the thread palette. -->
+<dict>
+	<key>name</key>
+	<string>Gruvbox Material Dark Olive</string>
+	<key>settings</key>
+	<array>
+		<dict>
+			<key>settings</key>
+			<dict>
+				<key>background</key>
+				<string>#282828</string>
+				<key>foreground</key>
+				<string>#D4BE98</string>
+				<key>caret</key>
+				<string>#A9B665</string>
+				<key>selection</key>
+				<string>#A9B665</string>
+				<key>selectionForeground</key>
+				<string>#000000</string>
+				<key>lineHighlight</key>
+				<string>#32302F</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>Comments</string>
+			<key>scope</key>
+			<string>comment, punctuation.definition.comment</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#A89984</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>Keywords and headings</string>
+			<key>scope</key>
+			<string>keyword, storage, markup.heading</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#D8A657</string>
+				<key>background</key>
+				<string>#32302F</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>Strings</string>
+			<key>scope</key>
+			<string>string</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#A9B665</string>
+				<key>background</key>
+				<string>#32302F</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>Functions and links</string>
+			<key>scope</key>
+			<string>entity.name.function, support.function, markup.underline.link</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#7DAEA3</string>
+				<key>background</key>
+				<string>#32302F</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>Types and classes</string>
+			<key>scope</key>
+			<string>entity.name.type, entity.name.class, support.type, support.class</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#89B482</string>
+				<key>background</key>
+				<string>#32302F</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>Constants and numbers</string>
+			<key>scope</key>
+			<string>constant, variable.language</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#D3869B</string>
+				<key>background</key>
+				<string>#32302F</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>Parameters and attributes</string>
+			<key>scope</key>
+			<string>variable.parameter, entity.other.attribute-name</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#E78A4E</string>
+				<key>background</key>
+				<string>#32302F</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>Invalid</string>
+			<key>scope</key>
+			<string>invalid</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#EA6962</string>
+				<key>background</key>
+				<string>#32302F</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>Diff additions</string>
+			<key>scope</key>
+			<string>markup.inserted, diff.inserted</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#A9B665</string>
+				<key>background</key>
+				<string>#34381B</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>Diff removals</string>
+			<key>scope</key>
+			<string>markup.deleted, diff.deleted</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#EA6962</string>
+				<key>background</key>
+				<string>#402120</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>Diff changes</string>
+			<key>scope</key>
+			<string>markup.changed, diff.changed</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#D8A657</string>
+				<key>background</key>
+				<string>#4F422E</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>Codex accent and thread titles</string>
+			<key>scope</key>
+			<string>codex.accent</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#A9B665</string>
+			</dict>
+		</dict>
+	</array>
+</dict>
+</plist>

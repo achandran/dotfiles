@@ -1,27 +1,27 @@
-# Everforest Dark Medium: accent green (#A7C080), selection bg_green (#425047)
+# Gruvbox Material Dark with green accents and dark olive selection.
 gui:
   theme:
     activeBorderColor:
-      - "#A7C080"
+      - "#A9B665"
       - bold
     inactiveBorderColor:
-      - "#56635F"
+      - "#5A524C"
     searchingActiveBorderColor:
-      - "#DBBC7F"
+      - "#A9B665"
       - bold
     optionsTextColor:
-      - "#7FBBB3"
+      - "#A9B665"
     selectedLineBgColor:
-      - "#425047"
+      - "#34381B"
     cherryPickedCommitFgColor:
-      - "#A7C080"
+      - "#A9B665"
     cherryPickedCommitBgColor:
-      - "#3D484D"
+      - "#34381B"
     markedBaseCommitFgColor:
-      - "#7FBBB3"
+      - "#7DAEA3"
     markedBaseCommitBgColor:
-      - "#4D4C43"
+      - "#374141"
     unstagedChangesColor:
-      - "#E67E80"
+      - "#EA6962"
     defaultFgColor:
-      - "#D3C6AA"
+      - "#D4BE98"
