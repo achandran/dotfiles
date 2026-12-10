@@ -1,13 +1,10 @@
 bindkey -v
 bindkey 'jk' vi-cmd-mode
-# Match Ghostty text selection
-zle_highlight=(region:fg=#000000,bg=#A9B665 paste:fg=#000000,bg=#A9B665)
+source ~/.config/zsh/kanso.zsh
 
 export CLICOLOR=1
 export FZF_DEFAULT_COMMAND='fd --type f --no-ignore --follow --exclude "{.git/*,node_modules/*}"'
 export FZF_CTRL_T_COMMAND='fd --type d --no-ignore --follow --exclude "{.git,node_modules}"'
-# Use the terminal's ANSI palette; current line uses bg_diff_green with green highlights
-export FZF_DEFAULT_OPTS='--color=base16,bg+:#34381B,fg+:-1:regular,hl:#A9B665,hl+:#A9B665:bold,pointer:#A9B665,prompt:#A9B665,marker:#E78A4E,border:#5A524C,gutter:-1'
 # GNU equivalent of macOS's default LSCOLORS (exfxcxdxbxegedabagacad), for fd
 export LS_COLORS='di=34:ln=35:so=32:pi=33:ex=31:bd=34;46:cd=34;43:su=30;41:sg=30;46:tw=30;42:ow=30;43'
 export BAT_THEME=ansi

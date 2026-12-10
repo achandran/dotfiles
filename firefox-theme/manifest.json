@@ -1,0 +1,99 @@
+{
+  "manifest_version": 2,
+  "name": "Kanso Pearl and Ink",
+  "version": "1.0.0",
+  "description": "Kanso Pearl for light appearance and Kanso Ink for dark appearance, with blue accents.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "kanso-pearl-ink@dotfiles.local",
+      "strict_min_version": "95.0",
+      "data_collection_permissions": {
+        "required": [
+          "none"
+        ]
+      }
+    }
+  },
+  "theme": {
+    "colors": {
+      "frame": "#F2F1EF",
+      "toolbar": "#F2F1EF",
+      "tab_background_text": "#22262D",
+      "tab_selected": "#C4CBDC",
+      "tab_text": "#22262D",
+      "tab_line": "#4D699B",
+      "tab_loading": "#4D699B",
+      "toolbar_text": "#22262D",
+      "icons_attention": "#4D699B",
+      "toolbar_field": "#E2E1DF",
+      "toolbar_field_text": "#22262D",
+      "toolbar_field_focus": "#E2E1DF",
+      "toolbar_field_text_focus": "#22262D",
+      "toolbar_field_border": "#E2E1DF",
+      "toolbar_field_border_focus": "#4D699B",
+      "toolbar_field_highlight": "#4D699B",
+      "toolbar_field_highlight_text": "#F2F1EF",
+      "toolbar_bottom_separator": "#E2E1DF",
+      "toolbar_top_separator": "#E2E1DF",
+      "toolbar_vertical_separator": "#E2E1DF",
+      "button_background_active": "#C4CBDC",
+      "button_background_hover": "#E2E1DF",
+      "popup": "#E2E1DF",
+      "popup_text": "#22262D",
+      "popup_border": "#4D699B",
+      "popup_highlight": "#4D699B",
+      "popup_highlight_text": "#F2F1EF",
+      "sidebar": "#E2E1DF",
+      "sidebar_text": "#22262D",
+      "sidebar_border": "#E2E1DF",
+      "sidebar_highlight": "#4D699B",
+      "sidebar_highlight_text": "#F2F1EF",
+      "ntp_background": "#F2F1EF",
+      "ntp_text": "#22262D"
+    },
+    "properties": {
+      "content_color_scheme": "system"
+    }
+  },
+  "dark_theme": {
+    "colors": {
+      "frame": "#14171D",
+      "toolbar": "#14171D",
+      "tab_background_text": "#C5C9C7",
+      "tab_selected": "#223249",
+      "tab_text": "#C5C9C7",
+      "tab_line": "#8BA4B0",
+      "tab_loading": "#8BA4B0",
+      "toolbar_text": "#C5C9C7",
+      "icons_attention": "#8BA4B0",
+      "toolbar_field": "#22262D",
+      "toolbar_field_text": "#C5C9C7",
+      "toolbar_field_focus": "#22262D",
+      "toolbar_field_text_focus": "#C5C9C7",
+      "toolbar_field_border": "#22262D",
+      "toolbar_field_border_focus": "#8BA4B0",
+      "toolbar_field_highlight": "#8BA4B0",
+      "toolbar_field_highlight_text": "#14171D",
+      "toolbar_bottom_separator": "#22262D",
+      "toolbar_top_separator": "#22262D",
+      "toolbar_vertical_separator": "#22262D",
+      "button_background_active": "#223249",
+      "button_background_hover": "#22262D",
+      "popup": "#22262D",
+      "popup_text": "#C5C9C7",
+      "popup_border": "#8BA4B0",
+      "popup_highlight": "#8BA4B0",
+      "popup_highlight_text": "#14171D",
+      "sidebar": "#22262D",
+      "sidebar_text": "#C5C9C7",
+      "sidebar_border": "#22262D",
+      "sidebar_highlight": "#8BA4B0",
+      "sidebar_highlight_text": "#14171D",
+      "ntp_background": "#14171D",
+      "ntp_text": "#C5C9C7"
+    },
+    "properties": {
+      "content_color_scheme": "system"
+    }
+  }
+}

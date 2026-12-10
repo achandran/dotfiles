@@ -1,22 +1,67 @@
 :root {
-  --toolbar-bgcolor: #282828 !important;
-  --toolbar-color: #D4BE98 !important;
-  --toolbox-bgcolor: #1B1B1B !important;
-  --toolbox-textcolor: #D4BE98 !important;
-  --tab-selected-bgcolor: #34381B !important;
-  --tab-selected-textcolor: #A9B665 !important;
-  --toolbar-field-background-color: #32302F !important;
-  --toolbar-field-color: #D4BE98 !important;
-  --toolbar-field-focus-background-color: #32302F !important;
-  --toolbar-field-focus-color: #D4BE98 !important;
-  --focus-outline-color: #A9B665 !important;
+  --kanso-frame: #F2F1EF;
+  --kanso-surface: #E2E1DF;
+  --kanso-text: #22262D;
+  --kanso-blue: #4D699B;
+  --kanso-active: #C4CBDC;
+
+  --toolbar-bgcolor: var(--kanso-frame) !important;
+  --toolbar-color: var(--kanso-text) !important;
+  --toolbox-bgcolor: var(--kanso-surface) !important;
+  --toolbox-textcolor: var(--kanso-text) !important;
+  --tab-selected-bgcolor: var(--kanso-active) !important;
+  --tab-selected-textcolor: var(--kanso-text) !important;
+  --toolbar-field-background-color: var(--kanso-surface) !important;
+  --toolbar-field-color: var(--kanso-text) !important;
+  --toolbar-field-focus-background-color: var(--kanso-surface) !important;
+  --toolbar-field-focus-color: var(--kanso-text) !important;
+  --focus-outline-color: var(--kanso-blue) !important;
   font-family: "Berkeley Mono Retina", monospace !important;
 }
 
+@media (prefers-color-scheme: dark) {
+  :root {
+    --kanso-frame: #14171D;
+    --kanso-surface: #22262D;
+    --kanso-text: #C5C9C7;
+    --kanso-blue: #8BA4B0;
+    --kanso-active: #223249;
+  }
+}
+
+#urlbar-input::selection {
+  background-color: var(--kanso-blue) !important;
+  color: var(--kanso-frame) !important;
+}
+
 #urlbar {
+  --urlbar-background-color: var(--kanso-surface) !important;
+  --urlbar-background-color-focus: var(--kanso-surface) !important;
+  --toolbar-field-text-color: var(--kanso-text) !important;
+  --toolbar-field-text-color-focus: var(--kanso-text) !important;
+  --toolbar-field-border-color-focus: var(--kanso-blue) !important;
+  color: var(--kanso-text) !important;
   font-family: "Berkeley Mono Retina", monospace !important;
   font-size: 16px !important;
 }
+
+/* Firefox paints the rounded field and its autocomplete panel separately. */
+#urlbar > :is(#urlbar-background, .urlbar-background),
+#urlbar .urlbarView-background {
+  background-color: var(--kanso-surface) !important;
+}
+
+#urlbar .urlbarView,
+#urlbar :is(#urlbar-input, .urlbar-input, .urlbar-input-box) {
+  background-color: transparent !important;
+  color: var(--kanso-text) !important;
+}
+
+#urlbar .urlbarView {
+  --urlbarview-background-color-selected: var(--kanso-blue) !important;
+  --urlbarview-text-color-selected: var(--kanso-frame) !important;
+}
+
 .urlbarView-row:first-of-type {
   display: var(--mbarstyler-top-bar-display) !important;
 }

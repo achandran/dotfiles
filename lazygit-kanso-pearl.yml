@@ -1,0 +1,27 @@
+# Kanso Pearl with blue accents.
+gui:
+  theme:
+    activeBorderColor:
+      - "#4D699B"
+      - bold
+    inactiveBorderColor:
+      - "#9F9F99"
+    searchingActiveBorderColor:
+      - "#4D699B"
+      - bold
+    optionsTextColor:
+      - "#4D699B"
+    selectedLineBgColor:
+      - "#C4CBDC"
+    cherryPickedCommitFgColor:
+      - "#22262D"
+    cherryPickedCommitBgColor:
+      - "#C4CBDC"
+    markedBaseCommitFgColor:
+      - "#22262D"
+    markedBaseCommitBgColor:
+      - "#C4CBDC"
+    unstagedChangesColor:
+      - "#C84053"
+    defaultFgColor:
+      - "#22262D"

@@ -13,16 +13,4 @@ font-style-bold-italic = Bold Italic
 
 keybind = shift+enter=text:\n
 
-theme = Gruvbox Material Dark
-
-# Green cursor and text selection
-cursor-color = #A9B665
-cursor-text = #282828
-selection-background = #A9B665
-selection-foreground = #000000
-split-divider-color = #5A524C
-unfocused-split-fill = #1B1B1B
-search-background = #34381B
-search-foreground = #D4BE98
-search-selected-background = #A9B665
-search-selected-foreground = #1B1B1B
+theme = light:Kanso Pearl Blue,dark:Kanso Ink Blue

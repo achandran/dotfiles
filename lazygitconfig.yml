@@ -1,27 +1,27 @@
-# Gruvbox Material Dark with green accents and dark olive selection.
+# Kanso Ink with blue accents.
 gui:
   theme:
     activeBorderColor:
-      - "#A9B665"
+      - "#8BA4B0"
       - bold
     inactiveBorderColor:
-      - "#5A524C"
+      - "#4B4E57"
     searchingActiveBorderColor:
-      - "#A9B665"
+      - "#8BA4B0"
       - bold
     optionsTextColor:
-      - "#A9B665"
+      - "#8BA4B0"
     selectedLineBgColor:
-      - "#34381B"
+      - "#223249"
     cherryPickedCommitFgColor:
-      - "#A9B665"
+      - "#C5C9C7"
     cherryPickedCommitBgColor:
-      - "#34381B"
+      - "#223249"
     markedBaseCommitFgColor:
-      - "#7DAEA3"
+      - "#C5C9C7"
     markedBaseCommitBgColor:
-      - "#374141"
+      - "#223249"
     unstagedChangesColor:
-      - "#EA6962"
+      - "#C4746E"
     defaultFgColor:
-      - "#D4BE98"
+      - "#C5C9C7"

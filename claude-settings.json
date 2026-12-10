@@ -12,5 +12,5 @@
     "command": "zsh -f -c 'source ~/.config/zsh/prompt.zsh; vcs_info; print -rP -- \"$PROMPT_INFO\"'"
   },
   "tui": "default",
-  "theme": "custom:gruvbox-material-dark"
+  "theme": "custom:kanso-ink"
 }

@@ -5,24 +5,24 @@
      keep other colors in syntax highlighting and out of the thread palette. -->
 <dict>
 	<key>name</key>
-	<string>Gruvbox Material Dark Olive</string>
+	<string>Kanso Ink Blue</string>
 	<key>settings</key>
 	<array>
 		<dict>
 			<key>settings</key>
 			<dict>
 				<key>background</key>
-				<string>#282828</string>
-				<key>foreground</key>
-				<string>#D4BE98</string>
+				<string>#14171D</string>
 				<key>caret</key>
-				<string>#A9B665</string>
-				<key>selection</key>
-				<string>#A9B665</string>
-				<key>selectionForeground</key>
-				<string>#000000</string>
+				<string>#8BA4B0</string>
+				<key>foreground</key>
+				<string>#C5C9C7</string>
 				<key>lineHighlight</key>
-				<string>#32302F</string>
+				<string>#22262D</string>
+				<key>selection</key>
+				<string>#8BA4B0</string>
+				<key>selectionForeground</key>
+				<string>#14171D</string>
 			</dict>
 		</dict>
 		<dict>
@@ -33,7 +33,7 @@
 			<key>settings</key>
 			<dict>
 				<key>foreground</key>
-				<string>#A89984</string>
+				<string>#A4A7A4</string>
 			</dict>
 		</dict>
 		<dict>
@@ -43,10 +43,10 @@
 			<string>keyword, storage, markup.heading</string>
 			<key>settings</key>
 			<dict>
-				<key>foreground</key>
-				<string>#D8A657</string>
 				<key>background</key>
-				<string>#32302F</string>
+				<string>#22262D</string>
+				<key>foreground</key>
+				<string>#C4B28A</string>
 			</dict>
 		</dict>
 		<dict>
@@ -56,10 +56,10 @@
 			<string>entity.name.type</string>
 			<key>settings</key>
 			<dict>
-				<key>foreground</key>
-				<string>#D8A657</string>
 				<key>background</key>
-				<string>#32302F</string>
+				<string>#22262D</string>
+				<key>foreground</key>
+				<string>#C4B28A</string>
 			</dict>
 		</dict>
 		<dict>
@@ -69,14 +69,12 @@
 			<string>string</string>
 			<key>settings</key>
 			<dict>
-				<key>foreground</key>
-				<string>#7DAEA3</string>
 				<key>background</key>
-				<string>#32302F</string>
+				<string>#22262D</string>
+				<key>foreground</key>
+				<string>#8BA4B0</string>
 			</dict>
 		</dict>
-		<!-- The footer looks up single scopes. Nested code and document
-		     scopes keep their own string and type colors. -->
 		<dict>
 			<key>name</key>
 			<string>Strings</string>
@@ -84,10 +82,10 @@
 			<string>source string, text string</string>
 			<key>settings</key>
 			<dict>
-				<key>foreground</key>
-				<string>#A9B665</string>
 				<key>background</key>
-				<string>#32302F</string>
+				<string>#22262D</string>
+				<key>foreground</key>
+				<string>#8A9A7B</string>
 			</dict>
 		</dict>
 		<dict>
@@ -97,10 +95,10 @@
 			<string>entity.name.function, support.function, markup.underline.link</string>
 			<key>settings</key>
 			<dict>
-				<key>foreground</key>
-				<string>#7DAEA3</string>
 				<key>background</key>
-				<string>#32302F</string>
+				<string>#22262D</string>
+				<key>foreground</key>
+				<string>#8BA4B0</string>
 			</dict>
 		</dict>
 		<dict>
@@ -110,10 +108,10 @@
 			<string>source entity.name.type, text entity.name.type, entity.name.class, support.type, support.class</string>
 			<key>settings</key>
 			<dict>
-				<key>foreground</key>
-				<string>#89B482</string>
 				<key>background</key>
-				<string>#32302F</string>
+				<string>#22262D</string>
+				<key>foreground</key>
+				<string>#8EA4A2</string>
 			</dict>
 		</dict>
 		<dict>
@@ -123,10 +121,10 @@
 			<string>constant, variable.language</string>
 			<key>settings</key>
 			<dict>
-				<key>foreground</key>
-				<string>#D3869B</string>
 				<key>background</key>
-				<string>#32302F</string>
+				<string>#22262D</string>
+				<key>foreground</key>
+				<string>#A292A3</string>
 			</dict>
 		</dict>
 		<dict>
@@ -136,10 +134,10 @@
 			<string>variable.parameter, entity.other.attribute-name</string>
 			<key>settings</key>
 			<dict>
-				<key>foreground</key>
-				<string>#E78A4E</string>
 				<key>background</key>
-				<string>#32302F</string>
+				<string>#22262D</string>
+				<key>foreground</key>
+				<string>#B6927B</string>
 			</dict>
 		</dict>
 		<dict>
@@ -149,10 +147,10 @@
 			<string>invalid</string>
 			<key>settings</key>
 			<dict>
-				<key>foreground</key>
-				<string>#EA6962</string>
 				<key>background</key>
-				<string>#32302F</string>
+				<string>#22262D</string>
+				<key>foreground</key>
+				<string>#C4746E</string>
 			</dict>
 		</dict>
 		<dict>
@@ -162,10 +160,10 @@
 			<string>markup.inserted, diff.inserted</string>
 			<key>settings</key>
 			<dict>
-				<key>foreground</key>
-				<string>#A9B665</string>
 				<key>background</key>
-				<string>#34381B</string>
+				<string>#2B3328</string>
+				<key>foreground</key>
+				<string>#8A9A7B</string>
 			</dict>
 		</dict>
 		<dict>
@@ -175,10 +173,10 @@
 			<string>markup.deleted, diff.deleted</string>
 			<key>settings</key>
 			<dict>
-				<key>foreground</key>
-				<string>#EA6962</string>
 				<key>background</key>
-				<string>#402120</string>
+				<string>#43242B</string>
+				<key>foreground</key>
+				<string>#C4746E</string>
 			</dict>
 		</dict>
 		<dict>
@@ -188,10 +186,10 @@
 			<string>markup.changed, diff.changed</string>
 			<key>settings</key>
 			<dict>
-				<key>foreground</key>
-				<string>#D8A657</string>
 				<key>background</key>
-				<string>#4F422E</string>
+				<string>#49443C</string>
+				<key>foreground</key>
+				<string>#C4B28A</string>
 			</dict>
 		</dict>
 		<dict>
@@ -202,7 +200,7 @@
 			<key>settings</key>
 			<dict>
 				<key>foreground</key>
-				<string>#A9B665</string>
+				<string>#8BA4B0</string>
 			</dict>
 		</dict>
 	</array>

@@ -5,21 +5,22 @@ In MacOS, set Caps Lock to function as Control, Key Repeat to fast
 
 Uncheck font smoothing in general settings
 
-Set Appearance > Text highlight color to Other and enter Gruvbox Material green `#A9B665`. The equivalent command is:
+## Kanso day and night
 
-`defaults write -g AppleHighlightColor "0.662745 0.713725 0.396078 Other"`
+The light palette is Kanso Pearl with `pearlBlue4` (`#4D699B`). The dark palette is Kanso Ink with `blue3` (`#8BA4B0`). Choose **Auto** in macOS **System Settings → Appearance** for the system's day and night schedule.
 
-## Gruvbox Material Dark file locations
-
-Ghostty uses its bundled Gruvbox Material Dark theme with a green cursor and black text on a green selection. Terminal apps inherit Berkeley Mono Retina from Ghostty.
+Ghostty switches with macOS appearance. Neovim follows the terminal background, and the Firefox theme follows Firefox's light or dark appearance. zsh and fzf read macOS appearance at the prompt. The shell selects the matching Codex, Claude Code, Lazygit, and mpv variant on launch. Relaunch those programs when switching appearance. Terminal apps inherit Berkeley Mono Retina from Ghostty.
 
 - `ghosttyconfig` → `~/.config/ghostty/config`
+- `kanso-pearl.conf` → `~/.config/ghostty/themes/Kanso Pearl Blue`
+- `kanso-ink.conf` → `~/.config/ghostty/themes/Kanso Ink Blue`
 - `.zshrc` → `~/.zshrc`
-- `prompt.zsh` → `~/.config/zsh/prompt.zsh`
-- `claude-gruvbox-material-dark.json` → `~/.claude/themes/gruvbox-material-dark.json`
+- `kanso.zsh` and `prompt.zsh` → `~/.config/zsh/`
+- `claude-kanso-pearl.json` and `claude-kanso-ink.json` → `~/.claude/themes/kanso-pearl.json` and `~/.claude/themes/kanso-ink.json`
 - `claude-settings.json` → `~/.claude/settings.json`
-- `lazygitconfig.yml` → `~/Library/Application Support/lazygit/config.yml`
-- `nvim-gruvbox-material.lua` → `~/.config/nvim/lua/plugins/colorscheme.lua`
-- `userChrome.css` → `chrome/userChrome.css` in the Firefox profile
-- `mpv.conf` → `~/.config/mpv/mpv.conf`
-- `gruvbox-material-dark-olive.tmTheme` → `~/.codex/themes/gruvbox-material-dark-olive.tmTheme`. In Codex CLI, set `theme = "gruvbox-material-dark-olive"` under `[tui]` in `~/.codex/config.toml`.
+- `kanso-pearl-blue.tmTheme` and `kanso-ink-blue.tmTheme` → `~/.codex/themes/`. For direct launches, set `theme = "kanso-ink-blue"` under `[tui]` in `~/.codex/config.toml`.
+- `lazygitconfig.yml` and `lazygit-kanso-pearl.yml` → `config.yml` and `kanso-pearl.yml` under the directory reported by `lazygit --print-config-dir`.
+- `nvim-kanso.lua` → `~/.config/nvim/lua/plugins/colorscheme.lua`
+- `userChrome.css` → `chrome/userChrome.css` in the Firefox profile. Use Firefox's System theme to follow macOS with the stylesheet alone.
+- `firefox-theme/manifest.json` defines a standalone Firefox theme with both appearances. Load it temporarily via `about:debugging` to preview it.
+- `mpv.conf` → `~/.config/mpv/mpv.conf`. The default is Ink when mpv is launched outside the shell.
