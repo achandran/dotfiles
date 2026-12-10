@@ -20,9 +20,9 @@
 				<key>lineHighlight</key>
 				<string>#E2E1DF</string>
 				<key>selection</key>
-				<string>#4D699B</string>
+				<string>#6693BF</string>
 				<key>selectionForeground</key>
-				<string>#F2F1EF</string>
+				<string>#000000</string>
 			</dict>
 		</dict>
 		<dict>

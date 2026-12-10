@@ -10,21 +10,25 @@ _kanso_terminal_colors() {
   local variant=$(_kanso_variant)
   [[ ${_kanso_terminal_variant-} == "$variant" ]] && return 0
 
-  local background accent selection border
+  local accent border region_bg region_fg selection selection_fg selection_match
   case "$variant" in
     pearl)
-      background='#F2F1EF' accent='#4D699B' selection='#C4CBDC' border='#9F9F99'
+      accent='#4D699B' border='#9F9F99'
+      region_bg='#6693BF' region_fg='#000000'
+      selection=$region_bg selection_fg=$region_fg selection_match=$region_fg
       ;;
     ink)
-      background='#14171D' accent='#8BA4B0' selection='#223249' border='#4B4E57'
+      accent='#8BA4B0' border='#4B4E57'
+      region_bg=$accent region_fg='#14171D'
+      selection='#223249' selection_fg=-1 selection_match=$accent
       ;;
   esac
 
   zle_highlight=(
-    "region:fg=$background,bg=$accent"
-    "paste:fg=$background,bg=$accent"
+    "region:fg=$region_fg,bg=$region_bg"
+    "paste:fg=$region_fg,bg=$region_bg"
   )
-  export FZF_DEFAULT_OPTS="--color=base16,bg+:$selection,fg+:-1:regular,hl:$accent,hl+:$accent:bold,pointer:$accent,prompt:$accent,marker:$accent,border:$border,gutter:-1"
+  export FZF_DEFAULT_OPTS="--color=base16,bg+:$selection,fg+:${selection_fg}:regular,hl:$accent,hl+:${selection_match}:bold,pointer:$selection_match,prompt:$accent,marker:$accent,border:$border,gutter:-1"
   typeset -g _kanso_terminal_variant=$variant
 }
 

@@ -7,13 +7,12 @@ Uncheck font smoothing in general settings
 
 ## Kanso day and night
 
-The light palette is Kanso Pearl with `pearlBlue4` (`#4D699B`). The dark palette is Kanso Ink with `blue3` (`#8BA4B0`). Choose **Auto** in macOS **System Settings → Appearance** for the system's day and night schedule.
+The light palette is Kanso Pearl with `pearlBlue4` (`#4D699B`) for the cursor and `pearlTeal2` (`#6693BF`) with black text for selection. The dark palette is Kanso Ink with `blue3` (`#8BA4B0`). Choose **Auto** in macOS **System Settings → Appearance** for the system's day and night schedule.
 
-Ghostty switches with macOS appearance. Neovim follows the terminal background, and the Firefox theme follows Firefox's light or dark appearance. zsh and fzf read macOS appearance at the prompt. The shell selects the matching Codex, Claude Code, Lazygit, and mpv variant on launch. Relaunch those programs when switching appearance. Terminal apps inherit Berkeley Mono Retina from Ghostty.
+Ghostty switches with macOS appearance. Neovim follows the terminal background, and the Firefox theme follows Firefox's light or dark appearance. zsh and fzf read macOS appearance at the prompt. The shell selects the matching Codex, Claude Code, Lazygit, and mpv variant on launch. Relaunch those programs when switching appearance. Ghostty, Firefox's browser chrome, and mpv's on-screen display and subtitles use Berkeley Mono Medium in Pearl and Berkeley Mono Retina in Ink. Terminal apps inherit the font from Ghostty.
 
 - `ghosttyconfig` → `~/.config/ghostty/config`
-- `kanso-pearl.conf` → `~/.config/ghostty/themes/Kanso Pearl Blue`
-- `kanso-ink.conf` → `~/.config/ghostty/themes/Kanso Ink Blue`
+- `kanso_pearl.conf` and `kanso_ink.conf` → `~/.config/ghostty/themes/`
 - `.zshrc` → `~/.zshrc`
 - `kanso.zsh` and `prompt.zsh` → `~/.config/zsh/`
 - `claude-kanso-pearl.json` and `claude-kanso-ink.json` → `~/.claude/themes/kanso-pearl.json` and `~/.claude/themes/kanso-ink.json`

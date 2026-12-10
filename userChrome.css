@@ -3,7 +3,10 @@
   --kanso-surface: #E2E1DF;
   --kanso-text: #22262D;
   --kanso-blue: #4D699B;
+  --kanso-selection-bg: #6693BF;
+  --kanso-selection-fg: #000000;
   --kanso-active: #C4CBDC;
+  --kanso-font: "Berkeley Mono Medium", monospace;
 
   --toolbar-bgcolor: var(--kanso-frame) !important;
   --toolbar-color: var(--kanso-text) !important;
@@ -16,7 +19,7 @@
   --toolbar-field-focus-background-color: var(--kanso-surface) !important;
   --toolbar-field-focus-color: var(--kanso-text) !important;
   --focus-outline-color: var(--kanso-blue) !important;
-  font-family: "Berkeley Mono Retina", monospace !important;
+  font-family: var(--kanso-font) !important;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -25,13 +28,16 @@
     --kanso-surface: #22262D;
     --kanso-text: #C5C9C7;
     --kanso-blue: #8BA4B0;
+    --kanso-selection-bg: var(--kanso-blue);
+    --kanso-selection-fg: var(--kanso-frame);
     --kanso-active: #223249;
+    --kanso-font: "Berkeley Mono Retina", monospace;
   }
 }
 
-#urlbar-input::selection {
-  background-color: var(--kanso-blue) !important;
-  color: var(--kanso-frame) !important;
+:is(#urlbar-input, .urlbar-input)::selection {
+  background-color: var(--kanso-selection-bg) !important;
+  color: var(--kanso-selection-fg) !important;
 }
 
 #urlbar {
@@ -41,7 +47,7 @@
   --toolbar-field-text-color-focus: var(--kanso-text) !important;
   --toolbar-field-border-color-focus: var(--kanso-blue) !important;
   color: var(--kanso-text) !important;
-  font-family: "Berkeley Mono Retina", monospace !important;
+  font-family: var(--kanso-font) !important;
   font-size: 16px !important;
 }
 
@@ -58,8 +64,8 @@
 }
 
 #urlbar .urlbarView {
-  --urlbarview-background-color-selected: var(--kanso-blue) !important;
-  --urlbarview-text-color-selected: var(--kanso-frame) !important;
+  --urlbarview-background-color-selected: var(--kanso-selection-bg) !important;
+  --urlbarview-text-color-selected: var(--kanso-selection-fg) !important;
 }
 
 .urlbarView-row:first-of-type {
@@ -76,6 +82,6 @@
 }
 
 .tab-text.tab-label{
-  font-family: "Berkeley Mono Retina", monospace !important;
+  font-family: var(--kanso-font) !important;
   font-size: 12px !important;
 }
