@@ -1,71 +1,115 @@
 :root {
-  --kanso-frame: #F2F1EF;
-  --kanso-surface: #E2E1DF;
-  --kanso-text: #22262D;
-  --kanso-blue: #4D699B;
-  --kanso-selection-bg: #6693BF;
-  --kanso-selection-fg: #000000;
-  --kanso-active: #C4CBDC;
-  --kanso-font: "Berkeley Mono Medium", monospace;
+  --gruvbox-bg-dim: #1B1B1B;
+  --gruvbox-bg: #282828;
+  --gruvbox-surface: #32302F;
+  --gruvbox-hover: #45403D;
+  --gruvbox-text: #D4BE98;
+  --gruvbox-text-dim: #A89984;
+  --gruvbox-green: #A9B665;
+  --gruvbox-selection-bg: var(--gruvbox-green);
+  --gruvbox-selection-fg: #000000;
+  --gruvbox-active: #34381B;
+  --gruvbox-font: "Berkeley Mono Retina", monospace;
 
-  --toolbar-bgcolor: var(--kanso-frame) !important;
-  --toolbar-color: var(--kanso-text) !important;
-  --toolbox-bgcolor: var(--kanso-surface) !important;
-  --toolbox-textcolor: var(--kanso-text) !important;
-  --tab-selected-bgcolor: var(--kanso-active) !important;
-  --tab-selected-textcolor: var(--kanso-text) !important;
-  --toolbar-field-background-color: var(--kanso-surface) !important;
-  --toolbar-field-color: var(--kanso-text) !important;
-  --toolbar-field-focus-background-color: var(--kanso-surface) !important;
-  --toolbar-field-focus-color: var(--kanso-text) !important;
-  --focus-outline-color: var(--kanso-blue) !important;
-  font-family: var(--kanso-font) !important;
+  --toolbar-bgcolor: var(--gruvbox-bg) !important;
+  --toolbar-color: var(--gruvbox-text) !important;
+  --toolbox-bgcolor: var(--gruvbox-bg-dim) !important;
+  --toolbox-textcolor: var(--gruvbox-text) !important;
+  --tab-selected-bgcolor: var(--gruvbox-active) !important;
+  --tab-selected-textcolor: var(--gruvbox-green) !important;
+  --toolbar-field-background-color: var(--gruvbox-surface) !important;
+  --toolbar-field-color: var(--gruvbox-text) !important;
+  --toolbar-field-focus-background-color: var(--gruvbox-surface) !important;
+  --toolbar-field-focus-color: var(--gruvbox-text) !important;
+  --focus-outline-color: var(--gruvbox-green) !important;
+  font-family: var(--gruvbox-font) !important;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --kanso-frame: #14171D;
-    --kanso-surface: #22262D;
-    --kanso-text: #C5C9C7;
-    --kanso-blue: #8BA4B0;
-    --kanso-selection-bg: var(--kanso-blue);
-    --kanso-selection-fg: var(--kanso-frame);
-    --kanso-active: #223249;
-    --kanso-font: "Berkeley Mono Retina", monospace;
+/* Nova uses separate tokens for controls, toolbar colors, and tab outlines. */
+@media (forced-colors: none) {
+  :root:is(#main-window, #commonDialogWindow) {
+    color-scheme: dark !important;
+    --color-accent-primary: var(--gruvbox-green) !important;
+    --color-accent-primary-hover: color-mix(in srgb, var(--gruvbox-green), var(--gruvbox-text) 15%) !important;
+    --color-accent-primary-active: color-mix(in srgb, var(--gruvbox-green), var(--gruvbox-text) 30%) !important;
+    --button-text-color-primary: var(--gruvbox-bg-dim) !important;
+  }
+
+  #commonDialogWindow .checkbox-check {
+    accent-color: var(--gruvbox-green) !important;
+  }
+
+  :root#main-window[theme-in-app] {
+    --toolbox-background-image: none !important;
+    --toolbox-background-color: var(--gruvbox-bg-dim) !important;
+    --toolbox-background-color-inactive: var(--gruvbox-bg) !important;
+    --toolbox-text-color: var(--gruvbox-text) !important;
+    --toolbox-text-color-inactive: var(--gruvbox-text-dim) !important;
+    --toolbar-background-color: var(--gruvbox-bg) !important;
+    --toolbar-text-color: var(--gruvbox-text) !important;
+    --toolbarbutton-icon-fill: var(--gruvbox-text) !important;
+    --toolbarbutton-icon-fill-hover: var(--gruvbox-text) !important;
+    --toolbarbutton-icon-fill-active: var(--gruvbox-green) !important;
+    --toolbarbutton-icon-fill-disabled: var(--gruvbox-text-dim) !important;
+    --toolbarbutton-background-color-hover: var(--gruvbox-hover) !important;
+    --toolbarbutton-background-color-active: var(--gruvbox-active) !important;
+    --tab-background-color-selected: var(--gruvbox-active) !important;
+    --tab-text-color-selected: var(--gruvbox-green) !important;
+    --tabs-navbar-separator-color: var(--gruvbox-hover) !important;
+  }
+
+  .tabbrowser-tab:not([usercontextid]) > .tab-stack > .tab-background[selected] {
+    --tab-border-color-accent: linear-gradient(var(--gruvbox-green), var(--gruvbox-green)) !important;
+    --tab-border-color-selected: var(--gruvbox-green) !important;
   }
 }
 
 :is(#urlbar-input, .urlbar-input)::selection {
-  background-color: var(--kanso-selection-bg) !important;
-  color: var(--kanso-selection-fg) !important;
+  background-color: var(--gruvbox-selection-bg) !important;
+  color: var(--gruvbox-selection-fg) !important;
 }
 
 #urlbar {
-  --urlbar-background-color: var(--kanso-surface) !important;
-  --urlbar-background-color-focus: var(--kanso-surface) !important;
-  --toolbar-field-text-color: var(--kanso-text) !important;
-  --toolbar-field-text-color-focus: var(--kanso-text) !important;
-  --toolbar-field-border-color-focus: var(--kanso-blue) !important;
-  color: var(--kanso-text) !important;
-  font-family: var(--kanso-font) !important;
+  --urlbar-background-color: var(--gruvbox-surface) !important;
+  --urlbar-background-color-focus: var(--gruvbox-surface) !important;
+  --toolbar-field-text-color: var(--gruvbox-text) !important;
+  --toolbar-field-text-color-focus: var(--gruvbox-text) !important;
+  --toolbar-field-border-color-focus: var(--gruvbox-green) !important;
+  color: var(--gruvbox-text) !important;
+  font-family: var(--gruvbox-font) !important;
   font-size: 16px !important;
 }
 
 /* Firefox paints the rounded field and its autocomplete panel separately. */
 #urlbar > :is(#urlbar-background, .urlbar-background),
 #urlbar .urlbarView-background {
-  background-color: var(--kanso-surface) !important;
+  background-color: var(--gruvbox-surface) !important;
 }
 
 #urlbar .urlbarView,
 #urlbar :is(#urlbar-input, .urlbar-input, .urlbar-input-box) {
   background-color: transparent !important;
-  color: var(--kanso-text) !important;
+  color: var(--gruvbox-text) !important;
 }
 
 #urlbar .urlbarView {
-  --urlbarview-background-color-selected: var(--kanso-selection-bg) !important;
-  --urlbarview-text-color-selected: var(--kanso-selection-fg) !important;
+  --urlbarview-background-color-selected: var(--gruvbox-selection-bg) !important;
+  --urlbarview-text-color-selected: var(--gruvbox-selection-fg) !important;
+}
+
+@media (forced-colors: none) and (prefers-contrast: no-preference) {
+  :root#main-window[theme-in-app] .tab-content:not([selected], [multiselected]) .tab-text.tab-label {
+    color: var(--gruvbox-text-dim) !important;
+  }
+
+  #urlbar :is(#urlbar-input, .urlbar-input)::placeholder {
+    color: var(--gruvbox-text-dim) !important;
+    opacity: 1 !important;
+  }
+
+  #urlbar .urlbarView {
+    --urlbarview-text-color-secondary: var(--gruvbox-text-dim) !important;
+  }
 }
 
 .urlbarView-row:first-of-type {
@@ -81,7 +125,7 @@
   margin-block-start: 0 !important;
 }
 
-.tab-text.tab-label{
-  font-family: var(--kanso-font) !important;
+.tab-text.tab-label {
+  font-family: var(--gruvbox-font) !important;
   font-size: 12px !important;
 }
