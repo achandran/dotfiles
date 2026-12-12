@@ -11,9 +11,10 @@ Set Appearance > Text highlight color to Other and enter Gruvbox Material green 
 
 ## Gruvbox Material Dark file locations
 
-Ghostty uses its bundled Gruvbox Material Dark theme with a green cursor (`#A9B665`) and black text on a green selection. Terminal apps inherit Berkeley Mono Retina from Ghostty.
+Ghostty uses `gruvbox_material_dark.conf` with a green cursor (`#A9B665`) and black text on a green selection. Terminal apps inherit Berkeley Mono Retina from Ghostty.
 
 - `ghosttyconfig` → `~/.config/ghostty/config`
+- `gruvbox_material_dark.conf` → `~/.config/ghostty/themes/gruvbox_material_dark.conf`
 - `.zshrc` → `~/.zshrc`
 - `prompt.zsh` → `~/.config/zsh/prompt.zsh`
 - `claude-gruvbox-material-dark.json` → `~/.claude/themes/gruvbox-material-dark.json`
