@@ -22,6 +22,6 @@ Ghostty uses `gruvbox_material_dark.conf` with a green cursor (`#A9B665`) and bl
 - `gruvbox-material-dark-olive.tmTheme` → `~/.codex/themes/gruvbox-material-dark-olive.tmTheme`. In Codex CLI, set `theme = "gruvbox-material-dark-olive"` under `[tui]` in `~/.codex/config.toml`.
 - `lazygitconfig.yml` → `config.yml` under the directory reported by `lazygit --print-config-dir`.
 - `nvim-gruvbox-material.lua` → `~/.config/nvim/lua/plugins/colorscheme.lua`
-- `userChrome.css` → `chrome/userChrome.css` in the Firefox profile for Gruvbox Material Dark browser chrome, Berkeley Mono Retina, and green accents in browser dialogs.
-- `firefox-theme/manifest.json` defines the Gruvbox Material Dark Firefox theme with green accents. Website appearance follows the system by default.
+- `userChrome.css` → `chrome/userChrome.css` in the Firefox profile for Berkeley Mono Retina typography, URL bar layout cleanup, and minimal olive accent gap-fillers (dialog controls and autocomplete URL links).
+- `firefox-theme/` defines the Gruvbox Material Dark — Olive Firefox WebExtension theme (all chrome colors, icon, and metadata). Website appearance follows the system by default.
 - `mpv.conf` → `~/.config/mpv/mpv.conf`

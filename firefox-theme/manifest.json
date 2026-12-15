@@ -1,35 +1,36 @@
 {
   "manifest_version": 2,
   "name": "Gruvbox Material Dark — Olive",
-  "version": "1.0.0",
-  "description": "Gruvbox Material Dark with green accents and black text on green selections.",
+  "version": "1.1.0",
+  "description": "Gruvbox Material Dark with olive accents and black text on green selections.",
+  "icons": {
+    "48": "icon.svg",
+    "96": "icon.svg"
+  },
   "browser_specific_settings": {
     "gecko": {
       "id": "gruvbox-material-olive@dotfiles.local",
-      "strict_min_version": "95.0",
-      "data_collection_permissions": {
-        "required": [
-          "none"
-        ]
-      }
+      "strict_min_version": "95.0"
     }
   },
   "theme": {
     "colors": {
       "frame": "#1B1B1B",
       "frame_inactive": "#282828",
-      "tab_background_text": "#D4BE98",
+      "tab_background_text": "#7C6F64",
       "tab_selected": "#34381B",
       "tab_text": "#A9B665",
       "tab_line": "#A9B665",
       "tab_loading": "#A9B665",
       "toolbar": "#282828",
       "toolbar_text": "#D4BE98",
-      "toolbar_top_separator": "#45403D",
-      "toolbar_bottom_separator": "#45403D",
-      "toolbar_field": "#32302F",
+      "bookmark_text": "#D4BE98",
+      "toolbar_top_separator": "#1B1B1B",
+      "toolbar_bottom_separator": "#3C3836",
+      "toolbar_vertical_separator": "#45403D",
+      "toolbar_field": "#1B1B1B",
       "toolbar_field_text": "#D4BE98",
-      "toolbar_field_border": "#5A524C",
+      "toolbar_field_border": "#3C3836",
       "toolbar_field_focus": "#32302F",
       "toolbar_field_text_focus": "#DDC7A1",
       "toolbar_field_border_focus": "#A9B665",
@@ -38,7 +39,7 @@
       "icons": "#D4BE98",
       "icons_attention": "#A9B665",
       "button_background_hover": "#45403D",
-      "button_background_active": "#3B4439",
+      "button_background_active": "#34381B",
       "popup": "#32302F",
       "popup_text": "#DDC7A1",
       "popup_border": "#5A524C",
@@ -46,7 +47,7 @@
       "popup_highlight_text": "#000000",
       "sidebar": "#282828",
       "sidebar_text": "#D4BE98",
-      "sidebar_border": "#45403D",
+      "sidebar_border": "#3C3836",
       "sidebar_highlight": "#A9B665",
       "sidebar_highlight_text": "#000000",
       "ntp_background": "#282828",
