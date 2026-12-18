@@ -3,8 +3,8 @@
 
 fullscreen = true
 
-font-family = Berkeley Mono Retina
-window-title-font-family = Berkeley Mono Retina
+font-family = Berkeley Mono Medium
+window-title-font-family = Berkeley Mono Medium
 font-size = 16
 font-style-bold = Bold
 font-style-italic = Italic
@@ -13,4 +13,4 @@ font-style-bold-italic = Bold Italic
 
 keybind = shift+enter=text:\n
 
-theme = kanso_ink.conf
+theme = kanso_pearl.conf

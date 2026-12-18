@@ -4,19 +4,19 @@ return {
     lazy = false,
     priority = 1000,
     init = function()
-      vim.opt.background = "dark"
+      vim.opt.background = "light"
     end,
     opts = {
-      theme = "ink",
-      background = { light = "ink", dark = "ink" },
+      theme = "pearl",
+      background = { light = "pearl", dark = "pearl" },
       overrides = function(colors)
         local ui = colors.theme.ui
-        local accent = colors.palette.blue3
-        local selection = { fg = ui.bg, bg = accent }
+        local accent = colors.palette.pearlBlue4
+        local selection = { fg = "#000000", bg = colors.palette.pearlTeal2 }
         return {
-          Cursor = selection,
+          Cursor = { fg = ui.bg, bg = accent },
           Visual = selection,
-          Search = { fg = "#C5C9C7", bg = "#223249" },
+          Search = { fg = "#22262D", bg = "#C4CBDC" },
           CurSearch = selection,
           IncSearch = { link = "CurSearch" },
           PmenuSel = selection,
@@ -27,7 +27,7 @@ return {
   {
     "LazyVim/LazyVim",
     opts = {
-      colorscheme = "kanso-ink",
+      colorscheme = "kanso-pearl",
     },
   },
 }

@@ -5,24 +5,24 @@
      keep other colors in syntax highlighting and out of the thread palette. -->
 <dict>
 	<key>name</key>
-	<string>Kanso Ink Blue</string>
+	<string>Kanso Pearl Blue</string>
 	<key>settings</key>
 	<array>
 		<dict>
 			<key>settings</key>
 			<dict>
 				<key>background</key>
-				<string>#14171D</string>
+				<string>#F2F1EF</string>
 				<key>caret</key>
-				<string>#8BA4B0</string>
+				<string>#4D699B</string>
 				<key>foreground</key>
-				<string>#C5C9C7</string>
-				<key>lineHighlight</key>
 				<string>#22262D</string>
+				<key>lineHighlight</key>
+				<string>#E2E1DF</string>
 				<key>selection</key>
-				<string>#8BA4B0</string>
+				<string>#6693BF</string>
 				<key>selectionForeground</key>
-				<string>#14171D</string>
+				<string>#000000</string>
 			</dict>
 		</dict>
 		<dict>
@@ -33,7 +33,7 @@
 			<key>settings</key>
 			<dict>
 				<key>foreground</key>
-				<string>#A4A7A4</string>
+				<string>#6D6D69</string>
 			</dict>
 		</dict>
 		<dict>
@@ -44,9 +44,9 @@
 			<key>settings</key>
 			<dict>
 				<key>background</key>
-				<string>#22262D</string>
+				<string>#E2E1DF</string>
 				<key>foreground</key>
-				<string>#C4B28A</string>
+				<string>#77713F</string>
 			</dict>
 		</dict>
 		<dict>
@@ -57,9 +57,9 @@
 			<key>settings</key>
 			<dict>
 				<key>background</key>
-				<string>#22262D</string>
+				<string>#E2E1DF</string>
 				<key>foreground</key>
-				<string>#C4B28A</string>
+				<string>#77713F</string>
 			</dict>
 		</dict>
 		<dict>
@@ -70,9 +70,9 @@
 			<key>settings</key>
 			<dict>
 				<key>background</key>
-				<string>#22262D</string>
+				<string>#E2E1DF</string>
 				<key>foreground</key>
-				<string>#8BA4B0</string>
+				<string>#4D699B</string>
 			</dict>
 		</dict>
 		<dict>
@@ -83,9 +83,9 @@
 			<key>settings</key>
 			<dict>
 				<key>background</key>
-				<string>#22262D</string>
+				<string>#E2E1DF</string>
 				<key>foreground</key>
-				<string>#8A9A7B</string>
+				<string>#6F894E</string>
 			</dict>
 		</dict>
 		<dict>
@@ -96,9 +96,9 @@
 			<key>settings</key>
 			<dict>
 				<key>background</key>
-				<string>#22262D</string>
+				<string>#E2E1DF</string>
 				<key>foreground</key>
-				<string>#8BA4B0</string>
+				<string>#4D699B</string>
 			</dict>
 		</dict>
 		<dict>
@@ -109,9 +109,9 @@
 			<key>settings</key>
 			<dict>
 				<key>background</key>
-				<string>#22262D</string>
+				<string>#E2E1DF</string>
 				<key>foreground</key>
-				<string>#8EA4A2</string>
+				<string>#597B75</string>
 			</dict>
 		</dict>
 		<dict>
@@ -122,9 +122,9 @@
 			<key>settings</key>
 			<dict>
 				<key>background</key>
-				<string>#22262D</string>
+				<string>#E2E1DF</string>
 				<key>foreground</key>
-				<string>#A292A3</string>
+				<string>#624C83</string>
 			</dict>
 		</dict>
 		<dict>
@@ -135,9 +135,9 @@
 			<key>settings</key>
 			<dict>
 				<key>background</key>
-				<string>#22262D</string>
+				<string>#E2E1DF</string>
 				<key>foreground</key>
-				<string>#B6927B</string>
+				<string>#CC6D00</string>
 			</dict>
 		</dict>
 		<dict>
@@ -148,9 +148,9 @@
 			<key>settings</key>
 			<dict>
 				<key>background</key>
-				<string>#22262D</string>
+				<string>#E2E1DF</string>
 				<key>foreground</key>
-				<string>#C4746E</string>
+				<string>#C84053</string>
 			</dict>
 		</dict>
 		<dict>
@@ -161,9 +161,9 @@
 			<key>settings</key>
 			<dict>
 				<key>background</key>
-				<string>#2B3328</string>
+				<string>#B7D0AE</string>
 				<key>foreground</key>
-				<string>#8A9A7B</string>
+				<string>#6F894E</string>
 			</dict>
 		</dict>
 		<dict>
@@ -174,9 +174,9 @@
 			<key>settings</key>
 			<dict>
 				<key>background</key>
-				<string>#43242B</string>
+				<string>#D7AFAF</string>
 				<key>foreground</key>
-				<string>#C4746E</string>
+				<string>#C84053</string>
 			</dict>
 		</dict>
 		<dict>
@@ -187,9 +187,9 @@
 			<key>settings</key>
 			<dict>
 				<key>background</key>
-				<string>#49443C</string>
+				<string>#D5CEA3</string>
 				<key>foreground</key>
-				<string>#C4B28A</string>
+				<string>#77713F</string>
 			</dict>
 		</dict>
 		<dict>
@@ -200,7 +200,7 @@
 			<key>settings</key>
 			<dict>
 				<key>foreground</key>
-				<string>#8BA4B0</string>
+				<string>#4D699B</string>
 			</dict>
 		</dict>
 	</array>
