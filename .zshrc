@@ -7,7 +7,7 @@ export CLICOLOR=1
 export FZF_DEFAULT_COMMAND='fd --type f --no-ignore --follow --exclude "{.git/*,node_modules/*}"'
 export FZF_CTRL_T_COMMAND='fd --type d --no-ignore --follow --exclude "{.git,node_modules}"'
 # Use the terminal's ANSI palette; current line uses Kanso Pearl blue selection
-export FZF_DEFAULT_OPTS='--color=base16,bg+:#6693BF,fg+:#000000:regular,hl:#4D699B,hl+:#000000:bold,pointer:#000000,prompt:#4D699B,marker:#4D699B,border:#9F9F99,gutter:-1'
+export FZF_DEFAULT_OPTS='--color=base16,bg+:#6693BF,fg+:#000000:regular,hl:#4D699B:bold,hl+:#000000:bold:underline,pointer:#000000,prompt:#4D699B,marker:#4D699B,border:#9F9F99,gutter:-1'
 # GNU equivalent of macOS's default LSCOLORS (exfxcxdxbxegedabagacad), for fd
 export LS_COLORS='di=34:ln=35:so=32:pi=33:ex=31:bd=34;46:cd=34;43:su=30;41:sg=30;46:tw=30;42:ow=30;43'
 export BAT_THEME=ansi

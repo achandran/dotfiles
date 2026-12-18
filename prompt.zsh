@@ -12,5 +12,5 @@ setopt PROMPT_SUBST
 # Kanso Pearl black username, violet hostname, blue path, and yellow branch.
 PROMPT_INFO='%F{#000000}%n%F{#6D6D69}@%F{#624C83}%m%F{#6D6D69}:%F{#4D699B}%~%f %F{#77713F}${vcs_info_msg_0_}%f'
 
-# The $ is green after success and red after a failed command.
-PS1="${PROMPT_INFO}"$'\n''%(?.%F{2}.%F{1})$%f '
+# The $ uses the default foreground color after success and red after a failed command.
+PS1="${PROMPT_INFO}"$'\n''%(?.%f.%F{1})$%f '
