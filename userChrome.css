@@ -1,6 +1,6 @@
 /* Typography and layout (Firefox's Theme API cannot control fonts or spacing). */
 :root {
-  --kanso-font: "Berkeley Mono Medium", monospace;
+  --kanso-font: "Berkeley Mono Retina", monospace;
   font-family: var(--kanso-font) !important;
 }
 
@@ -22,29 +22,29 @@
   margin-block-start: 0 !important;
 }
 
-/* Minimal accent gap-fillers (no Firefox Theme API keys exist for these). */
+/* Minimal accent gap-fillers for Kanso Ink (no Firefox Theme API keys exist for these). */
 @media (forced-colors: none) {
   :root:is(#main-window, #commonDialogWindow) {
-    --color-accent-primary: #4D699B !important;
-    --color-accent-primary-hover: color-mix(in srgb, #4D699B, #22262D 15%) !important;
-    --color-accent-primary-active: color-mix(in srgb, #4D699B, #22262D 30%) !important;
-    --button-text-color-primary: #FFFFFF !important;
-    --focus-outline-color: #4D699B !important;
+    --color-accent-primary: #8BA4B0 !important;
+    --color-accent-primary-hover: color-mix(in srgb, #8BA4B0, #C5C9C7 15%) !important;
+    --color-accent-primary-active: color-mix(in srgb, #8BA4B0, #C5C9C7 30%) !important;
+    --button-text-color-primary: #14171D !important;
+    --focus-outline-color: #8BA4B0 !important;
   }
 
   #commonDialogWindow .checkbox-check {
-    accent-color: #4D699B !important;
+    accent-color: #8BA4B0 !important;
   }
 
   #urlbar .urlbarView {
-    --link-color: #4D699B !important;
+    --link-color: #8BA4B0 !important;
   }
 
   #urlbar .urlbarView-url {
-    color: #4D699B !important;
+    color: #8BA4B0 !important;
   }
 
   #urlbar .urlbarView-row[selected] :is(.urlbarView-url, .urlbarView-title-separator, .urlbarView-action) {
-    color: #000000 !important;
+    color: #14171D !important;
   }
 }
