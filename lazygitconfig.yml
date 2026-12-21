@@ -12,17 +12,17 @@ gui:
     optionsTextColor:
       - "#4D699B"
     selectedLineBgColor:
-      - "#6693BF"
+      - "#9FB5C9"
     selectedLineFgColor:
-      - "#000000"
+      - "#22262D"
     cherryPickedCommitFgColor:
       - "#22262D"
     cherryPickedCommitBgColor:
-      - "#C4CBDC"
+      - "#C7D7E0"
     markedBaseCommitFgColor:
       - "#22262D"
     markedBaseCommitBgColor:
-      - "#C4CBDC"
+      - "#C7D7E0"
     unstagedChangesColor:
       - "#C84053"
     defaultFgColor:

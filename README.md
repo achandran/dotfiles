@@ -5,13 +5,13 @@ In MacOS, set Caps Lock to function as Control, Key Repeat to fast
 
 Uncheck font smoothing in general settings
 
-Set Appearance > Text highlight color to Other and enter Kanso Pearl blue `#6693BF`. The equivalent command is:
+Set Appearance > Text highlight color to Other and enter Kanso Pearl `pearlBlue3` `#9FB5C9`. The equivalent command is:
 
-`defaults write -g AppleHighlightColor "0.400000 0.576471 0.749020 Other"`
+`defaults write -g AppleHighlightColor "0.623529 0.709804 0.788235 Other"`
 
 ## Kanso Pearl file locations
 
-Ghostty (and Rex via theme import) uses `kanso_pearl.conf` with a `pearlBlue4` cursor (`#4D699B`) and black text on a `pearlTeal2` blue selection (`#6693BF`). Terminal apps inherit Berkeley Mono Medium from Ghostty/Rex.
+Ghostty (and Rex via theme import) uses `kanso_pearl.conf` with a `pearlBlue4` cursor (`#4D699B`) and `pearlBlack0` text (`#22262D`) on a `pearlBlue3` blue selection (`#9FB5C9`), plus `pearlBlue1` (`#C7D7E0`) for passive search highlights. Every color across all configs comes straight from `webhooked/kanso.nvim`. Terminal apps inherit Berkeley Mono Medium from Ghostty/Rex.
 
 - `ghosttyconfig` → `~/.config/ghostty/config`
 - `kanso_pearl.conf` → `~/.config/ghostty/themes/kanso_pearl.conf` (also importable in Rex under **Settings → Themes**)

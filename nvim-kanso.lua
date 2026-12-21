@@ -11,12 +11,13 @@ return {
       background = { light = "pearl", dark = "pearl" },
       overrides = function(colors)
         local ui = colors.theme.ui
-        local accent = colors.palette.pearlBlue4
-        local selection = { fg = "#000000", bg = colors.palette.pearlTeal2 }
+        local p = colors.palette
+        local accent = p.pearlBlue4
+        local selection = { fg = p.pearlBlack0, bg = p.pearlBlue3 }
         return {
           Cursor = { fg = ui.bg, bg = accent },
           Visual = selection,
-          Search = { fg = "#22262D", bg = "#C4CBDC" },
+          Search = { fg = p.pearlBlack0, bg = p.pearlBlue1 },
           CurSearch = selection,
           IncSearch = { link = "CurSearch" },
           PmenuSel = selection,

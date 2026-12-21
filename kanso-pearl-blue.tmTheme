@@ -20,9 +20,9 @@
 				<key>lineHighlight</key>
 				<string>#E2E1DF</string>
 				<key>selection</key>
-				<string>#6693BF</string>
+				<string>#9FB5C9</string>
 				<key>selectionForeground</key>
-				<string>#000000</string>
+				<string>#22262D</string>
 			</dict>
 		</dict>
 		<dict>
@@ -174,7 +174,7 @@
 			<key>settings</key>
 			<dict>
 				<key>background</key>
-				<string>#D7AFAF</string>
+				<string>#D9A594</string>
 				<key>foreground</key>
 				<string>#C84053</string>
 			</dict>
@@ -187,7 +187,7 @@
 			<key>settings</key>
 			<dict>
 				<key>background</key>
-				<string>#D5CEA3</string>
+				<string>#F9D791</string>
 				<key>foreground</key>
 				<string>#77713F</string>
 			</dict>

@@ -28,7 +28,7 @@
     --color-accent-primary: #4D699B !important;
     --color-accent-primary-hover: color-mix(in srgb, #4D699B, #22262D 15%) !important;
     --color-accent-primary-active: color-mix(in srgb, #4D699B, #22262D 30%) !important;
-    --button-text-color-primary: #FFFFFF !important;
+    --button-text-color-primary: #F2F1EF !important;
     --focus-outline-color: #4D699B !important;
   }
 
@@ -45,6 +45,6 @@
   }
 
   #urlbar .urlbarView-row[selected] :is(.urlbarView-url, .urlbarView-title-separator, .urlbarView-action) {
-    color: #000000 !important;
+    color: #22262D !important;
   }
 }
