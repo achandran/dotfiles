@@ -28,7 +28,7 @@
     --color-accent-primary: #A9B665 !important;
     --color-accent-primary-hover: color-mix(in srgb, #A9B665, #DDC7A1 15%) !important;
     --color-accent-primary-active: color-mix(in srgb, #A9B665, #DDC7A1 30%) !important;
-    --button-text-color-primary: #1B1B1B !important;
+    --button-text-color-primary: #000000 !important;
     --focus-outline-color: #A9B665 !important;
   }
 
