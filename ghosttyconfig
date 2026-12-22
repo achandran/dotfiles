@@ -3,6 +3,8 @@
 
 fullscreen = true
 
+font-family = Berkeley Mono Retina
+window-title-font-family = Berkeley Mono Retina
 font-size = 16
 font-style-bold = Bold
 font-style-italic = Italic
@@ -11,4 +13,4 @@ font-style-bold-italic = Bold Italic
 
 keybind = shift+enter=text:\n
 
-theme = light:kanso_pearl.conf,dark:kanso_ink.conf
+theme = gruvbox_material_dark.conf

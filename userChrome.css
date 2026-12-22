@@ -1,22 +1,16 @@
 /* Typography and layout (Firefox's Theme API cannot control fonts or spacing). */
 :root {
-  --kanso-font: "Berkeley Mono Medium", monospace;
-  font-family: var(--kanso-font) !important;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --kanso-font: "Berkeley Mono Retina", monospace;
-  }
+  --gruvbox-font: "Berkeley Mono Retina", monospace;
+  font-family: var(--gruvbox-font) !important;
 }
 
 #urlbar {
-  font-family: var(--kanso-font) !important;
+  font-family: var(--gruvbox-font) !important;
   font-size: 16px !important;
 }
 
 .tab-text.tab-label {
-  font-family: var(--kanso-font) !important;
+  font-family: var(--gruvbox-font) !important;
   font-size: 12px !important;
 }
 
@@ -31,53 +25,26 @@
 /* Minimal accent gap-fillers (no Firefox Theme API keys exist for these). */
 @media (forced-colors: none) {
   :root:is(#main-window, #commonDialogWindow) {
-    --color-accent-primary: #4D699B !important;
-    --color-accent-primary-hover: color-mix(in srgb, #4D699B, #22262D 15%) !important;
-    --color-accent-primary-active: color-mix(in srgb, #4D699B, #22262D 30%) !important;
-    --button-text-color-primary: #F2F1EF !important;
-    --focus-outline-color: #4D699B !important;
+    --color-accent-primary: #A9B665 !important;
+    --color-accent-primary-hover: color-mix(in srgb, #A9B665, #DDC7A1 15%) !important;
+    --color-accent-primary-active: color-mix(in srgb, #A9B665, #DDC7A1 30%) !important;
+    --button-text-color-primary: #1B1B1B !important;
+    --focus-outline-color: #A9B665 !important;
   }
 
   #commonDialogWindow .checkbox-check {
-    accent-color: #4D699B !important;
+    accent-color: #A9B665 !important;
   }
 
   #urlbar .urlbarView {
-    --link-color: #4D699B !important;
+    --link-color: #89B482 !important;
   }
 
   #urlbar .urlbarView-url {
-    color: #4D699B !important;
+    color: #89B482 !important;
   }
 
   #urlbar .urlbarView-row[selected] :is(.urlbarView-url, .urlbarView-title-separator, .urlbarView-action) {
-    color: #22262D !important;
-  }
-}
-
-/* Kanso Ink dark-mode accent gap-fillers (official kanso.nvim blue3 / blue / blue2 / inkBg0). */
-@media (forced-colors: none) and (prefers-color-scheme: dark) {
-  :root:is(#main-window, #commonDialogWindow) {
-    --color-accent-primary: #8BA4B0 !important;
-    --color-accent-primary-hover: #7FB4CA !important;
-    --color-accent-primary-active: #658594 !important;
-    --button-text-color-primary: #14171D !important;
-    --focus-outline-color: #8BA4B0 !important;
-  }
-
-  #commonDialogWindow .checkbox-check {
-    accent-color: #8BA4B0 !important;
-  }
-
-  #urlbar .urlbarView {
-    --link-color: #8BA4B0 !important;
-  }
-
-  #urlbar .urlbarView-url {
-    color: #8BA4B0 !important;
-  }
-
-  #urlbar .urlbarView-row[selected] :is(.urlbarView-url, .urlbarView-title-separator, .urlbarView-action) {
-    color: #14171D !important;
+    color: #000000 !important;
   }
 }
