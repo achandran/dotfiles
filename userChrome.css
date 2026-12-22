@@ -4,6 +4,12 @@
   font-family: var(--kanso-font) !important;
 }
 
+@media (prefers-color-scheme: dark) {
+  :root {
+    --kanso-font: "Berkeley Mono Retina", monospace;
+  }
+}
+
 #urlbar {
   font-family: var(--kanso-font) !important;
   font-size: 16px !important;
@@ -46,5 +52,32 @@
 
   #urlbar .urlbarView-row[selected] :is(.urlbarView-url, .urlbarView-title-separator, .urlbarView-action) {
     color: #22262D !important;
+  }
+}
+
+/* Kanso Ink dark-mode accent gap-fillers (official kanso.nvim blue3 / blue / blue2 / inkBg0). */
+@media (forced-colors: none) and (prefers-color-scheme: dark) {
+  :root:is(#main-window, #commonDialogWindow) {
+    --color-accent-primary: #8BA4B0 !important;
+    --color-accent-primary-hover: #7FB4CA !important;
+    --color-accent-primary-active: #658594 !important;
+    --button-text-color-primary: #14171D !important;
+    --focus-outline-color: #8BA4B0 !important;
+  }
+
+  #commonDialogWindow .checkbox-check {
+    accent-color: #8BA4B0 !important;
+  }
+
+  #urlbar .urlbarView {
+    --link-color: #8BA4B0 !important;
+  }
+
+  #urlbar .urlbarView-url {
+    color: #8BA4B0 !important;
+  }
+
+  #urlbar .urlbarView-row[selected] :is(.urlbarView-url, .urlbarView-title-separator, .urlbarView-action) {
+    color: #14171D !important;
   }
 }
