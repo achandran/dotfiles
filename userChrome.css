@@ -1,16 +1,16 @@
 /* Typography and layout (Firefox's Theme API cannot control fonts or spacing). */
 :root {
-  --gruvbox-font: "Berkeley Mono Retina", monospace;
-  font-family: var(--gruvbox-font) !important;
+  --kanso-font: "Berkeley Mono Medium", monospace;
+  font-family: var(--kanso-font) !important;
 }
 
 #urlbar {
-  font-family: var(--gruvbox-font) !important;
+  font-family: var(--kanso-font) !important;
   font-size: 16px !important;
 }
 
 .tab-text.tab-label {
-  font-family: var(--gruvbox-font) !important;
+  font-family: var(--kanso-font) !important;
   font-size: 12px !important;
 }
 
@@ -25,26 +25,26 @@
 /* Minimal accent gap-fillers (no Firefox Theme API keys exist for these). */
 @media (forced-colors: none) {
   :root:is(#main-window, #commonDialogWindow) {
-    --color-accent-primary: #A9B665 !important;
-    --color-accent-primary-hover: color-mix(in srgb, #A9B665, #DDC7A1 15%) !important;
-    --color-accent-primary-active: color-mix(in srgb, #A9B665, #DDC7A1 30%) !important;
-    --button-text-color-primary: #000000 !important;
-    --focus-outline-color: #A9B665 !important;
+    --color-accent-primary: #4D699B !important;
+    --color-accent-primary-hover: color-mix(in srgb, #4D699B, #22262D 15%) !important;
+    --color-accent-primary-active: color-mix(in srgb, #4D699B, #22262D 30%) !important;
+    --button-text-color-primary: #F2F1EF !important;
+    --focus-outline-color: #4D699B !important;
   }
 
   #commonDialogWindow .checkbox-check {
-    accent-color: #A9B665 !important;
+    accent-color: #4D699B !important;
   }
 
   #urlbar .urlbarView {
-    --link-color: #89B482 !important;
+    --link-color: #4D699B !important;
   }
 
   #urlbar .urlbarView-url {
-    color: #89B482 !important;
+    color: #4D699B !important;
   }
 
   #urlbar .urlbarView-row[selected] :is(.urlbarView-url, .urlbarView-title-separator, .urlbarView-action) {
-    color: #000000 !important;
+    color: #22262D !important;
   }
 }

@@ -5,12 +5,12 @@
 autoload -Uz vcs_info
 precmd() { vcs_info }
 # Format the vcs_info_msg_0_ variable
-zstyle ':vcs_info:git:*' formats '(%F{5}%b%F{7})'
+zstyle ':vcs_info:git:*' formats '(%b)'
 
 setopt PROMPT_SUBST
 
-# Gruvbox Material Dark green username, yellow hostname, blue path, and purple branch.
-PROMPT_INFO='%F{2}%n%F{7}@%F{3}%m%F{7}:%F{4}%~ %F{7}${vcs_info_msg_0_}%f'
+# Kanso Pearl ink username (pearlBlack0), violet hostname, blue path, and yellow branch.
+PROMPT_INFO='%F{#22262D}%n%F{#6D6D69}@%F{#624C83}%m%F{#6D6D69}:%F{#4D699B}%~%f %F{#77713F}${vcs_info_msg_0_}%f'
 
-# The $ is green after success and red after a failed command.
-PS1="${PROMPT_INFO}"$'\n''%(?.%F{2}.%F{1})$%f '
+# The $ uses the default foreground color after success and red after a failed command.
+PS1="${PROMPT_INFO}"$'\n''%(?.%f.%F{1})$%f '

@@ -1,0 +1,2209 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kanso Pearl — Ghostty Theme Palette &amp; Color Guide</title>
+  <style>
+    :root {
+      /* Core Ghostty Chrome — 100% official kanso.nvim Pearl tokens */
+      --kp-bg: #F2F1EF;           /* pearlWhite0 */
+      --kp-unfocused: #E2E1DF;    /* pearlWhite1 / pearlGray */
+      --kp-border-subtle: #DDDDDB;/* pearlWhite2 */
+      --kp-border-mid: #CACAC7;   /* pearlWhite3 */
+      --kp-divider: #9F9F99;      /* pearlGray4 */
+      --kp-fg: #22262D;           /* pearlBlack0 */
+      --kp-fg-dim: #545464;       /* pearlBlack1 */
+      --kp-subtle: #6D6D69;       /* pearlGray3 */
+
+      /* Official Kanso Pearl Blue Accent System */
+      --kp-accent: #4D699B;       /* pearlBlue4 */
+      --kp-selection-bg: #9FB5C9; /* pearlBlue3 */
+      --kp-selection-fg: #22262D; /* pearlBlack0 */
+      --kp-search-bg: #C7D7E0;    /* pearlBlue1 */
+      --kp-search-fg: #22262D;    /* pearlBlack0 */
+
+      /* ANSI 16-Color Palette */
+      --kp-ansi-0: #22262D;  /* pearlBlack0 */
+      --kp-ansi-1: #C84053;  /* pearlRed */
+      --kp-ansi-2: #6F894E;  /* pearlGreen */
+      --kp-ansi-3: #77713F;  /* pearlYellow */
+      --kp-ansi-4: #4D699B;  /* pearlBlue4 */
+      --kp-ansi-5: #B35B79;  /* pearlPink */
+      --kp-ansi-6: #597B75;  /* pearlAqua */
+      --kp-ansi-7: #22262D;  /* pearlBlack0 */
+      --kp-ansi-8: #6D6D69;  /* pearlGray3 */
+      --kp-ansi-9: #D7474B;  /* pearlRed2 */
+      --kp-ansi-10: #6E915F; /* pearlGreen2 */
+      --kp-ansi-11: #836F4A; /* pearlYellow2 */
+      --kp-ansi-12: #6693BF; /* pearlTeal2 */
+      --kp-ansi-13: #624C83; /* pearlViolet4 */
+      --kp-ansi-14: #5E857A; /* pearlAqua2 */
+      --kp-ansi-15: #43436C; /* pearlBlack2 */
+
+      /* Official Kanso Pearl Ecosystem Tokens */
+      --kp-gray2: #5C6068;     /* pearlGray2 */
+      --kp-orange: #CC6D00;    /* pearlOrange */
+      --kp-diff-add: #B7D0AE;  /* pearlGreen3 */
+      --kp-diff-rem: #D9A594;  /* pearlRed4 */
+      --kp-diff-chg: #F9D791;  /* pearlYellow4 */
+
+      /* Typography */
+      --font-mono: "Berkeley Mono Medium", "Berkeley Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    }
+
+    * { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--kp-bg);
+      color: var(--kp-fg);
+      font-family: var(--font-mono);
+      font-size: 14px;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      margin: 0;
+      background: var(--kp-bg);
+      color: var(--kp-fg);
+    }
+
+    /* Live Kanso Pearl text selection across the entire guide */
+    ::selection {
+      background: var(--kp-selection-bg);
+      color: var(--kp-selection-fg);
+    }
+
+    a {
+      color: var(--kp-accent);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    code {
+      font-family: var(--font-mono);
+      font-size: 0.92em;
+      background: var(--kp-unfocused);
+      padding: 1px 5px;
+      border-radius: 3px;
+    }
+
+    .page {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 40px 28px 80px;
+    }
+
+    /* ── Header / Masthead ───────────────────────────────────────────── */
+    .masthead {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 20px 32px;
+      align-items: end;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--kp-divider);
+      margin-bottom: 22px;
+    }
+
+    .eyebrow {
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--kp-accent);
+      margin: 0 0 8px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .eyebrow-dot {
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      background: var(--kp-accent);
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 30px;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      font-weight: 700;
+      color: var(--kp-fg);
+    }
+
+    .subtitle {
+      margin: 0;
+      color: var(--kp-subtle);
+      font-size: 13px;
+      max-width: 68ch;
+    }
+
+    .meta-stack {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 10px;
+    }
+
+    .meta-pills {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      gap: 6px;
+    }
+
+    .pill {
+      font-size: 11px;
+      padding: 3px 8px;
+      border: 1px solid var(--kp-border-mid);
+      background: var(--kp-unfocused);
+      color: var(--kp-fg);
+      border-radius: 3px;
+      white-space: nowrap;
+    }
+
+    .pill strong {
+      color: var(--kp-accent);
+      font-weight: 600;
+    }
+
+    /* Copy format switcher */
+    .copy-bar {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11px;
+      color: var(--kp-subtle);
+    }
+
+    .seg-group {
+      display: inline-flex;
+      border: 1px solid var(--kp-divider);
+      border-radius: 3px;
+      overflow: hidden;
+      background: var(--kp-bg);
+    }
+
+    .seg-btn {
+      appearance: none;
+      border: 0;
+      border-right: 1px solid var(--kp-border-mid);
+      background: transparent;
+      color: var(--kp-fg);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      padding: 4px 9px;
+      cursor: pointer;
+      transition: background 0.12s ease, color 0.12s ease;
+    }
+    .seg-btn:last-child { border-right: 0; }
+    .seg-btn:hover { background: var(--kp-unfocused); }
+    .seg-btn.active {
+      background: var(--kp-selection-bg);
+      color: var(--kp-selection-fg);
+      font-weight: 700;
+    }
+
+    /* Top anchor navigation */
+    .toc {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 18px;
+      align-items: center;
+      font-size: 12px;
+      margin-bottom: 36px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--kp-border-subtle);
+    }
+
+    .toc-label {
+      color: var(--kp-subtle);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-right: 4px;
+    }
+
+    .toc a {
+      color: var(--kp-fg);
+      padding: 2px 0;
+      border-bottom: 2px solid transparent;
+    }
+    .toc a:hover {
+      color: var(--kp-accent);
+      border-bottom-color: var(--kp-accent);
+      text-decoration: none;
+    }
+
+    /* ── Sections ────────────────────────────────────────────────────── */
+    section {
+      margin-bottom: 52px;
+      scroll-margin-top: 24px;
+    }
+
+    .sec-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 16px;
+      margin-bottom: 16px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--kp-border-mid);
+    }
+
+    .sec-title {
+      margin: 0;
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+    }
+
+    .sec-num {
+      font-size: 11px;
+      color: var(--kp-accent);
+      font-weight: 600;
+      letter-spacing: 0.06em;
+    }
+
+    .sec-desc {
+      margin: 0;
+      font-size: 12px;
+      color: var(--kp-subtle);
+    }
+
+    /* ── Spectrum Strip ──────────────────────────────────────────────── */
+    .spectrum-bar {
+      display: grid;
+      grid-template-columns: repeat(16, 1fr);
+      height: 16px;
+      border-radius: 3px;
+      overflow: hidden;
+      border: 1px solid var(--kp-border-mid);
+      margin-bottom: 34px;
+    }
+
+    .spectrum-bar span {
+      display: block;
+      height: 100%;
+      cursor: pointer;
+      transition: transform 0.12s ease;
+    }
+    .spectrum-bar span:hover {
+      transform: scaleY(1.35);
+      position: relative;
+      z-index: 2;
+    }
+
+    /* ── Core Chrome Cards ───────────────────────────────────────────── */
+    .chrome-groups {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .group-panel {
+      background: var(--kp-unfocused);
+      border: 1px solid var(--kp-border-mid);
+      border-radius: 4px;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .group-cards {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .group-label {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      color: var(--kp-fg-dim);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--kp-border-mid);
+    }
+
+    .swatch-card {
+      border: 1px solid var(--kp-border-mid);
+      border-radius: 3px;
+      overflow: hidden;
+      background: var(--kp-bg);
+      cursor: pointer;
+      transition: border-color 0.12s ease, transform 0.12s ease;
+      text-align: left;
+      padding: 0;
+      width: 100%;
+      font-family: inherit;
+      color: inherit;
+    }
+
+    .swatch-card:hover {
+      border-color: var(--kp-accent);
+      transform: translateY(-1px);
+    }
+
+    .swatch-card:focus-visible {
+      outline: 2px solid var(--kp-accent);
+      outline-offset: 2px;
+    }
+
+    .swatch-chip {
+      height: 62px;
+      padding: 9px 11px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+      border-bottom: 1px solid var(--kp-border-subtle);
+    }
+
+    .chip-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 11px;
+      gap: 8px;
+    }
+
+    .chip-hex {
+      font-weight: 700;
+      font-size: 13px;
+      font-variant-numeric: tabular-nums;
+      letter-spacing: 0.02em;
+    }
+
+    .chip-badge {
+      font-size: 10px;
+      padding: 1px 5px;
+      border-radius: 2px;
+      border: 1px solid currentColor;
+      opacity: 0.85;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .chip-sample {
+      font-size: 11px;
+      opacity: 0.9;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .swatch-meta {
+      padding: 9px 11px 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .swatch-name {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--kp-fg);
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+    }
+
+    .swatch-token {
+      font-size: 10.5px;
+      font-weight: 500;
+      color: var(--kp-accent);
+    }
+
+    .swatch-keys {
+      font-size: 11px;
+      color: var(--kp-subtle);
+      line-height: 1.4;
+    }
+
+    .swatch-vals {
+      margin-top: 2px;
+      font-size: 10.5px;
+      color: var(--kp-subtle);
+      font-variant-numeric: tabular-nums;
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    /* ── ANSI 16-Color Paired Grid ───────────────────────────────────── */
+    .ansi-grid {
+      display: grid;
+      grid-template-columns: repeat(8, 1fr);
+      gap: 10px;
+    }
+
+    .ansi-col {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .ansi-hue-head {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--kp-subtle);
+      text-align: center;
+      padding-bottom: 4px;
+      border-bottom: 1px solid var(--kp-border-mid);
+    }
+
+    .ansi-tile {
+      appearance: none;
+      width: 100%;
+      padding: 0;
+      border: 1px solid var(--kp-border-mid);
+      border-radius: 3px;
+      overflow: hidden;
+      background: var(--kp-bg);
+      cursor: pointer;
+      text-align: left;
+      font-family: inherit;
+      color: inherit;
+      transition: border-color 0.12s ease, transform 0.12s ease;
+    }
+
+    .ansi-tile:hover {
+      border-color: var(--kp-accent);
+      transform: translateY(-1px);
+    }
+
+    .ansi-tile:focus-visible {
+      outline: 2px solid var(--kp-accent);
+      outline-offset: 2px;
+    }
+
+    .ansi-color {
+      height: 58px;
+      padding: 7px 8px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border-bottom: 1px solid var(--kp-border-subtle);
+    }
+
+    .ansi-slot {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .ansi-aa {
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .ansi-info {
+      padding: 7px 8px 8px;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .ansi-hex {
+      font-size: 11.5px;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      color: var(--kp-fg);
+    }
+
+    .ansi-role {
+      font-size: 10px;
+      color: var(--kp-subtle);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .ansi-ratio {
+      margin-top: 3px;
+      font-size: 10px;
+      font-variant-numeric: tabular-nums;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: var(--kp-subtle);
+    }
+
+    .grade {
+      font-size: 9.5px;
+      font-weight: 700;
+      padding: 0 4px;
+      border-radius: 2px;
+      letter-spacing: 0.03em;
+    }
+    .grade.aaa { background: #B7D0AE; color: #22262D; }
+    .grade.aa  { background: #C7D7E0; color: #22262D; }
+    .grade.lg  { background: #F9D791; color: #22262D; }
+    .grade.low { background: #D9A594; color: #22262D; }
+
+    .ansi-notes {
+      margin-top: 14px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+    }
+
+    .note-box {
+      background: var(--kp-unfocused);
+      border: 1px solid var(--kp-border-mid);
+      border-left: 3px solid var(--kp-accent);
+      border-radius: 3px;
+      padding: 10px 12px;
+      font-size: 11.5px;
+      line-height: 1.45;
+    }
+
+    .note-box strong {
+      display: block;
+      font-size: 11px;
+      margin-bottom: 3px;
+      color: var(--kp-fg);
+    }
+
+    .note-box span {
+      color: var(--kp-fg-dim);
+    }
+
+    /* ── Live Ghostty Terminal Preview ───────────────────────────────── */
+    .term-controls {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .term-hint {
+      font-size: 11.5px;
+      color: var(--kp-subtle);
+    }
+
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .ctrl-btn {
+      appearance: none;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      padding: 5px 10px;
+      border: 1px solid var(--kp-divider);
+      background: var(--kp-bg);
+      color: var(--kp-fg);
+      border-radius: 3px;
+      cursor: pointer;
+      transition: background 0.12s ease, border-color 0.12s ease;
+    }
+    .ctrl-btn:hover { background: var(--kp-unfocused); border-color: var(--kp-accent); }
+    .ctrl-btn.active {
+      background: var(--kp-accent);
+      border-color: var(--kp-accent);
+      color: var(--kp-bg);
+    }
+
+    .ghostty-window {
+      border: 1px solid var(--kp-divider);
+      border-radius: 8px;
+      overflow: hidden;
+      background: var(--kp-bg);
+      box-shadow: 0 12px 30px rgba(34, 38, 45, 0.08);
+    }
+
+    .ghostty-titlebar {
+      background: var(--kp-unfocused);
+      border-bottom: 1px solid var(--kp-border-mid);
+      padding: 8px 14px;
+      display: grid;
+      grid-template-columns: 72px 1fr 72px;
+      align-items: center;
+      font-size: 11.5px;
+      color: var(--kp-fg);
+      user-select: none;
+    }
+
+    .traffic-lights {
+      display: flex;
+      gap: 7px;
+      align-items: center;
+    }
+
+    .tl {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      border: 1px solid rgba(34, 38, 45, 0.18);
+    }
+    .tl.red    { background: #D7474B; }
+    .tl.yellow { background: #E98A00; }
+    .tl.green  { background: #6F894E; }
+
+    .ghostty-title {
+      text-align: center;
+      font-weight: 600;
+      color: var(--kp-fg);
+    }
+
+    .ghostty-title span {
+      color: var(--kp-subtle);
+      font-weight: 400;
+    }
+
+    .ghostty-splits {
+      display: grid;
+      grid-template-columns: 1.25fr 1px 1fr;
+      min-height: 330px;
+    }
+
+    .split-divider {
+      background: var(--kp-divider);
+    }
+
+    .pane {
+      padding: 16px 18px;
+      background: var(--kp-bg);
+      color: var(--kp-fg);
+      font-size: 13px;
+      line-height: 1.55;
+      cursor: pointer;
+      position: relative;
+      transition: background 0.15s ease;
+      overflow-x: auto;
+    }
+
+    .pane.unfocused {
+      background: var(--kp-unfocused);
+    }
+
+    .pane-tag {
+      position: absolute;
+      top: 8px;
+      right: 10px;
+      font-size: 10px;
+      padding: 1px 6px;
+      border-radius: 2px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      border: 1px solid var(--kp-border-mid);
+      background: var(--kp-bg);
+      color: var(--kp-subtle);
+      pointer-events: none;
+    }
+
+    .pane:not(.unfocused) .pane-tag {
+      border-color: var(--kp-accent);
+      color: var(--kp-accent);
+    }
+
+    .pane pre {
+      margin: 0;
+      font-family: var(--font-mono);
+      white-space: pre;
+    }
+
+    /* Terminal token colors — 100% official kanso.nvim */
+    .t-user   { color: #22262D; font-weight: 700; }
+    .t-muted  { color: #6D6D69; }
+    .t-host   { color: #624C83; }
+    .t-path   { color: #4D699B; }
+    .t-branch { color: #77713F; }
+    .t-red    { color: #C84053; }
+    .t-bred   { color: #D7474B; }
+    .t-green  { color: #6F894E; }
+    .t-bgreen { color: #6E915F; }
+    .t-yellow { color: #77713F; }
+    .t-byel   { color: #836F4A; }
+    .t-blue   { color: #4D699B; }
+    .t-bblue  { color: #6693BF; }
+    .t-mag    { color: #B35B79; }
+    .t-bmag   { color: #624C83; }
+    .t-cyan   { color: #597B75; }
+    .t-bcyan  { color: #5E857A; }
+    .t-bwhite { color: #43436C; }
+    .t-bblack { color: #6D6D69; }
+    .t-sel    { background: #9FB5C9; color: #22262D; }
+    .t-match  { background: #C7D7E0; color: #22262D; }
+    .t-cur    { background: #4D699B; color: #F2F1EF; }
+    .t-diff-a { background: #B7D0AE; color: #22262D; }
+    .t-diff-r { background: #D9A594; color: #22262D; }
+    .t-bold   { font-weight: 700; }
+
+    .search-bar {
+      display: none;
+      margin-bottom: 10px;
+      padding: 4px 8px;
+      background: var(--kp-unfocused);
+      border: 1px solid var(--kp-accent);
+      border-radius: 3px;
+      font-size: 11.5px;
+      justify-content: space-between;
+      align-items: center;
+      color: var(--kp-fg);
+    }
+
+    .ghostty-window.show-search .search-bar {
+      display: flex;
+    }
+
+    /* ── Color Usage Guide ───────────────────────────────────────────── */
+    .guide-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+
+    .guide-card {
+      background: var(--kp-unfocused);
+      border: 1px solid var(--kp-border-mid);
+      border-radius: 4px;
+      padding: 16px 18px;
+    }
+
+    .guide-card h3 {
+      margin: 0 0 10px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--kp-fg);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .guide-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      font-size: 12px;
+    }
+
+    .guide-list li {
+      display: grid;
+      grid-template-columns: 18px 1fr;
+      gap: 10px;
+      align-items: start;
+    }
+
+    .dot-swatch {
+      width: 14px;
+      height: 14px;
+      border-radius: 2px;
+      border: 1px solid rgba(34, 38, 45, 0.25);
+      margin-top: 2px;
+      display: inline-block;
+      cursor: pointer;
+    }
+
+    .rule-title {
+      font-weight: 700;
+      color: var(--kp-fg);
+    }
+
+    .rule-body {
+      color: var(--kp-fg-dim);
+    }
+
+    /* Blue 3-step ladder visual */
+    .blue-ladder {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin: 10px 0 12px;
+    }
+
+    .ladder-step {
+      border-radius: 3px;
+      padding: 9px 10px;
+      border: 1px solid rgba(34, 38, 45, 0.14);
+      cursor: pointer;
+    }
+
+    .ladder-step strong {
+      display: block;
+      font-size: 11.5px;
+      margin-bottom: 2px;
+    }
+
+    .ladder-step span {
+      display: block;
+      font-size: 10.5px;
+      opacity: 0.9;
+    }
+
+    /* Ecosystem strip */
+    .eco-strip {
+      margin-top: 16px;
+      background: var(--kp-unfocused);
+      border: 1px solid var(--kp-border-mid);
+      border-radius: 4px;
+      padding: 14px 16px;
+    }
+
+    .eco-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 10px;
+      font-size: 12px;
+    }
+
+    .eco-head strong { color: var(--kp-fg); }
+    .eco-head span { color: var(--kp-fg-dim); font-size: 11px; }
+
+    .eco-grid {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 8px;
+    }
+
+    .eco-chip {
+      appearance: none;
+      border: 1px solid var(--kp-border-mid);
+      border-radius: 3px;
+      background: var(--kp-bg);
+      padding: 0;
+      overflow: hidden;
+      cursor: pointer;
+      text-align: left;
+      font-family: inherit;
+      transition: border-color 0.12s ease;
+    }
+    .eco-chip:hover { border-color: var(--kp-accent); }
+
+    .eco-color {
+      height: 28px;
+      border-bottom: 1px solid var(--kp-border-subtle);
+    }
+
+    .eco-meta {
+      padding: 6px 8px;
+    }
+
+    .eco-hex {
+      display: block;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--kp-fg);
+    }
+
+    .eco-role {
+      display: block;
+      font-size: 10px;
+      color: var(--kp-subtle);
+    }
+
+    /* ── Contrast Matrix & Interactive Pair Tester ───────────────────── */
+    .contrast-layout {
+      display: grid;
+      grid-template-columns: 1.55fr 1fr;
+      gap: 18px;
+      align-items: start;
+    }
+
+    .table-wrap {
+      border: 1px solid var(--kp-border-mid);
+      border-radius: 4px;
+      overflow-x: auto;
+      background: var(--kp-bg);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 11.5px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    th, td {
+      padding: 7px 10px;
+      border-bottom: 1px solid var(--kp-border-subtle);
+      text-align: left;
+      white-space: nowrap;
+    }
+
+    tr:last-child td { border-bottom: 0; }
+
+    th {
+      background: var(--kp-unfocused);
+      font-size: 10.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--kp-fg);
+      font-weight: 700;
+    }
+
+    .td-swatch {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-weight: 600;
+    }
+
+    .mini-sq {
+      width: 12px;
+      height: 12px;
+      border-radius: 2px;
+      border: 1px solid rgba(34, 38, 45, 0.25);
+      display: inline-block;
+      flex-shrink: 0;
+    }
+
+    .ratio-cell {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    /* Pair Tester */
+    .tester {
+      background: var(--kp-unfocused);
+      border: 1px solid var(--kp-border-mid);
+      border-radius: 4px;
+      padding: 16px;
+    }
+
+    .tester h3 {
+      margin: 0 0 10px;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .tester-preview {
+      border: 1px solid var(--kp-border-mid);
+      border-radius: 4px;
+      padding: 16px;
+      margin-bottom: 12px;
+      transition: background 0.12s ease, color 0.12s ease;
+    }
+
+    .tester-sample-lg {
+      font-size: 18px;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .tester-sample-sm {
+      font-size: 12.5px;
+      line-height: 1.5;
+    }
+
+    .tester-stats {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 8px 10px;
+      background: var(--kp-bg);
+      border: 1px solid var(--kp-border-mid);
+      border-radius: 3px;
+      margin-bottom: 12px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .tester-ratio {
+      font-size: 18px;
+      font-weight: 700;
+    }
+
+    .tester-badges {
+      display: flex;
+      gap: 5px;
+      font-size: 10.5px;
+    }
+
+    .picker-label {
+      font-size: 10.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--kp-fg-dim);
+      margin: 10px 0 6px;
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .picker-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+    }
+
+    .pick-dot {
+      appearance: none;
+      width: 24px;
+      height: 24px;
+      border-radius: 3px;
+      border: 1px solid rgba(34, 38, 45, 0.25);
+      cursor: pointer;
+      padding: 0;
+      position: relative;
+    }
+
+    .pick-dot.selected {
+      outline: 2px solid var(--kp-accent);
+      outline-offset: 2px;
+    }
+
+    /* ── Export Code Tabs ────────────────────────────────────────────── */
+    .export-box {
+      border: 1px solid var(--kp-border-mid);
+      border-radius: 4px;
+      overflow: hidden;
+      background: var(--kp-unfocused);
+    }
+
+    .export-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 8px 12px;
+      background: var(--kp-unfocused);
+      border-bottom: 1px solid var(--kp-border-mid);
+      gap: 10px;
+    }
+
+    .export-tabs {
+      display: flex;
+      gap: 4px;
+    }
+
+    .export-tab {
+      appearance: none;
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--kp-fg);
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      padding: 4px 10px;
+      border-radius: 3px;
+      cursor: pointer;
+    }
+
+    .export-tab:hover { background: var(--kp-bg); }
+    .export-tab.active {
+      background: var(--kp-bg);
+      border-color: var(--kp-border-mid);
+      color: var(--kp-accent);
+      font-weight: 700;
+    }
+
+    .export-pre {
+      margin: 0;
+      padding: 16px 18px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      line-height: 1.55;
+      overflow-x: auto;
+      background: var(--kp-bg);
+      color: var(--kp-fg);
+      display: none;
+    }
+
+    .export-pre.active { display: block; }
+
+    /* ── Footer & Toast ──────────────────────────────────────────────── */
+    footer {
+      margin-top: 56px;
+      padding-top: 16px;
+      border-top: 1px solid var(--kp-border-mid);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-size: 11.5px;
+      color: var(--kp-subtle);
+    }
+
+    .toast {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      background: var(--kp-fg);
+      color: var(--kp-bg);
+      padding: 9px 14px;
+      border-radius: 4px;
+      font-size: 12px;
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      box-shadow: 0 8px 24px rgba(34, 38, 45, 0.22);
+      opacity: 0;
+      transform: translateY(8px);
+      pointer-events: none;
+      transition: opacity 0.16s ease, transform 0.16s ease;
+      z-index: 99;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .toast-chip {
+      width: 12px;
+      height: 12px;
+      border-radius: 2px;
+      border: 1px solid rgba(242, 241, 239, 0.4);
+    }
+
+    /* ── Responsive ──────────────────────────────────────────────────── */
+    @media (max-width: 1024px) {
+      .chrome-groups { grid-template-columns: 1fr; }
+      .ansi-grid { grid-template-columns: repeat(4, 1fr); }
+      .ansi-notes { grid-template-columns: repeat(2, 1fr); }
+      .contrast-layout { grid-template-columns: 1fr; }
+      .eco-grid { grid-template-columns: repeat(3, 1fr); }
+    }
+
+    @media (max-width: 760px) {
+      .masthead { grid-template-columns: 1fr; }
+      .meta-stack { align-items: flex-start; }
+      .meta-pills { justify-content: flex-start; }
+      .ghostty-splits { grid-template-columns: 1fr; }
+      .split-divider { height: 1px; }
+      .guide-grid { grid-template-columns: 1fr; }
+      .ansi-grid { grid-template-columns: repeat(2, 1fr); }
+      .ansi-notes { grid-template-columns: 1fr; }
+      .eco-grid { grid-template-columns: repeat(2, 1fr); }
+      .blue-ladder { grid-template-columns: 1fr; }
+    }
+
+    @media print {
+      .copy-bar, .toc, .term-controls, .tester, .toast { display: none !important; }
+      body { background: #F2F1EF; }
+      .page { padding: 12px; max-width: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <!-- ── Masthead ──────────────────────────────────────────────────── -->
+    <header class="masthead">
+      <div>
+        <p class="eyebrow"><span class="eyebrow-dot"></span>Ghostty Theme Specification · 100% Official kanso.nvim Pearl</p>
+        <h1>Kanso Pearl</h1>
+        <p class="subtitle">
+          Warm paper-and-ink light palette built strictly from official <code>webhooked/kanso.nvim</code> Pearl tokens:
+          <code>pearlBlue4</code> (<code>#4D699B</code>) cursor, <code>pearlBlue3</code> (<code>#9FB5C9</code>) selection
+          with <code>pearlBlack0</code> (<code>#22262D</code>) ink, and <code>pearlBlue1</code> (<code>#C7D7E0</code>) search wash.
+        </p>
+      </div>
+      <div class="meta-stack">
+        <div class="meta-pills">
+          <span class="pill">File <strong>kanso_pearl.conf</strong></span>
+          <span class="pill">Font <strong>Berkeley Mono Medium 16pt</strong></span>
+          <span class="pill">Palette <strong>Strict kanso.nvim</strong></span>
+        </div>
+        <div class="copy-bar">
+          <span>Click any swatch to copy:</span>
+          <div class="seg-group" role="group" aria-label="Copy format">
+            <button class="seg-btn active" type="button" data-fmt="hex">HEX</button>
+            <button class="seg-btn" type="button" data-fmt="rgb">RGB</button>
+            <button class="seg-btn" type="button" data-fmt="hsl">HSL</button>
+            <button class="seg-btn" type="button" data-fmt="var">CSS</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <nav class="toc" aria-label="Page sections">
+      <span class="toc-label">Jump to</span>
+      <a href="#core">01 Core Chrome</a>
+      <a href="#ansi">02 ANSI 16 Palette</a>
+      <a href="#preview">03 Live Ghostty Preview</a>
+      <a href="#guide">04 Usage Guide</a>
+      <a href="#contrast">05 Contrast &amp; Pair Tester</a>
+      <a href="#export">06 Config &amp; Tokens</a>
+    </nav>
+
+    <!-- Quick visual spectrum ribbon -->
+    <div class="spectrum-bar" id="spectrum-bar" aria-label="Kanso Pearl color ribbon"></div>
+
+    <!-- ── 01 Core Chrome ────────────────────────────────────────────── -->
+    <section id="core">
+      <div class="sec-head">
+        <h2 class="sec-title"><span class="sec-num">01</span> Core Surfaces, Ink &amp; Blue Accents</h2>
+        <p class="sec-desc">Non-palette UI keys in <code>kanso_pearl.conf</code> — every token comes verbatim from <code>kanso.nvim/lua/kanso/colors.lua</code></p>
+      </div>
+
+      <div class="chrome-groups">
+        <!-- Surfaces & Structure -->
+        <div class="group-panel">
+          <div class="group-label">
+            <span>Surfaces &amp; Structure</span>
+            <span>3 tokens</span>
+          </div>
+          <div class="group-cards" id="group-surfaces"></div>
+        </div>
+
+        <!-- Foreground & Ink -->
+        <div class="group-panel">
+          <div class="group-label">
+            <span>Foreground &amp; Muted Ink</span>
+            <span>2 tokens</span>
+          </div>
+          <div class="group-cards" id="group-ink"></div>
+        </div>
+
+        <!-- Blue Accent System -->
+        <div class="group-panel">
+          <div class="group-label">
+            <span>Official Pearl Blue Accents</span>
+            <span>3 tokens</span>
+          </div>
+          <div class="group-cards" id="group-accents"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── 02 ANSI 16-Color Palette ──────────────────────────────────── -->
+    <section id="ansi">
+      <div class="sec-head">
+        <h2 class="sec-title"><span class="sec-num">02</span> ANSI 16-Color Terminal Palette</h2>
+        <p class="sec-desc">Paired Normal (<code>0–7</code>) above Bright (<code>8–15</code>) · Contrast measured against <code>#F2F1EF</code></p>
+      </div>
+
+      <div class="ansi-grid" id="ansi-grid"></div>
+
+      <div class="ansi-notes">
+        <div class="note-box">
+          <strong>Dark ANSI White (<code>0</code> &amp; <code>7</code>)</strong>
+          <span>Both slots use <code>pearlBlack0</code> (<code>#22262D</code>) so tools printing ANSI white stay legible on the light <code>#F2F1EF</code> canvas.</span>
+        </div>
+        <div class="note-box">
+          <strong>Indigo Bright White (<code>15</code>)</strong>
+          <span><code>pearlBlack2</code> (<code>#43436C</code>) replaces light gray with deep slate-indigo (8.24:1 AAA), preserving crisp hierarchy.</span>
+        </div>
+        <div class="note-box">
+          <strong>Aligned Bright Black (<code>8</code>)</strong>
+          <span><code>pearlGray3</code> (<code>#6D6D69</code>, 4.60:1 AA) matches Neovim's <code>term[9]</code>, comments, and prompt punctuation exactly.</span>
+        </div>
+        <div class="note-box">
+          <strong>Violet Bright Magenta (<code>13</code>)</strong>
+          <span><code>pearlViolet4</code> (<code>#624C83</code>, 6.46:1 AA) shifts cleanly from rose <code>pearlPink</code> (<code>#B35B79</code>) to cool violet for hostnames &amp; keywords.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── 03 Live Ghostty Preview ───────────────────────────────────── -->
+    <section id="preview">
+      <div class="sec-head">
+        <h2 class="sec-title"><span class="sec-num">03</span> Live Ghostty Split Preview</h2>
+        <p class="sec-desc">Rendered with exact <code>kanso_pearl.conf</code> chrome, <code>prompt.zsh</code>, and <code>fzf</code> colors</p>
+      </div>
+
+      <div class="term-controls">
+        <span class="term-hint">Click either split pane to toggle focus (<code>background</code> vs <code>unfocused-split-fill</code>).</span>
+        <div class="btn-row">
+          <button class="ctrl-btn" type="button" id="btn-swap-focus">Swap Split Focus</button>
+          <button class="ctrl-btn active" type="button" id="btn-toggle-search">Search Highlights</button>
+          <button class="ctrl-btn" type="button" id="btn-toggle-fail">Failed Prompt ($)</button>
+        </div>
+      </div>
+
+      <div class="ghostty-window show-search" id="ghostty-window">
+        <div class="ghostty-titlebar">
+          <div class="traffic-lights" aria-hidden="true">
+            <span class="tl red"></span>
+            <span class="tl yellow"></span>
+            <span class="tl green"></span>
+          </div>
+          <div class="ghostty-title">ghostty — ~/code/dotfiles <span>(kanso_pearl.conf)</span></div>
+          <div></div>
+        </div>
+
+        <div class="ghostty-splits">
+          <!-- Left Pane -->
+          <div class="pane" id="pane-left" role="button" tabindex="0" aria-label="Focus left terminal pane">
+            <span class="pane-tag" id="tag-left">Focused · #F2F1EF</span>
+            <div class="search-bar">
+              <span>Search: <strong>pearl</strong></span>
+              <span class="t-muted">2 / 3 · <span class="t-match"> pearlBlue1 </span> · <span class="t-sel"> pearlBlue3 </span></span>
+            </div>
+<pre><span class="t-user">anand</span><span class="t-muted">@</span><span class="t-host">nemesis</span><span class="t-muted">:</span><span class="t-path">~/code/dotfiles</span> <span class="t-branch">(master)</span>
+<span id="prompt-sigil">$</span> git status -sb
+<span class="t-green">## master...origin/master</span>
+ <span class="t-red">M</span> ghosttyconfig
+ <span class="t-green">A</span> kanso_<span class="t-match">pearl</span>.conf
+<span class="t-bblack">?? kanso-<span class="t-sel">pearl</span>-palette.html</span>
+
+<span class="t-user">anand</span><span class="t-muted">@</span><span class="t-host">nemesis</span><span class="t-muted">:</span><span class="t-path">~/code/dotfiles</span> <span class="t-branch">(master)</span>
+$ rg --colors 'path:fg:blue' --colors 'match:fg:red' accent
+<span class="t-blue">kanso_<span class="t-match">pearl</span>.conf</span>
+1:<span class="t-bblack"># Kanso Pearl with blue </span><span class="t-red">accent</span><span class="t-bblack">s</span>
+<span class="t-blue">nvim-kanso.lua</span>
+14:  <span class="t-bmag">local</span> <span class="t-red">accent</span> = p.<span class="t-cyan">pearlBlue4</span>
+
+<span class="t-sel"> selection-background=#9FB5C9 (pearlBlue3) · fg=#22262D </span>
+<span class="t-diff-a">+ selection-background = #9FB5C9  (pearlBlue3)</span>
+<span class="t-diff-r">- selection-background = #6693BF  (pearlTeal2)</span>
+
+<span class="t-user">anand</span><span class="t-muted">@</span><span class="t-host">nemesis</span><span class="t-muted">:</span><span class="t-path">~/code/dotfiles</span> <span class="t-branch">(master)</span>
+$ <span class="t-cur">g</span>hostty +show-config</pre>
+          </div>
+
+          <!-- Split Divider -->
+          <div class="split-divider" title="split-divider-color: #9F9F99"></div>
+
+          <!-- Right Pane -->
+          <div class="pane unfocused" id="pane-right" role="button" tabindex="0" aria-label="Focus right terminal pane">
+            <span class="pane-tag" id="tag-right">Unfocused · #E2E1DF</span>
+<pre><span class="t-bblack"># fzf + bat preview (unfocused split)</span>
+<span class="t-blue">&gt;</span> kanso
+<span class="t-bblack">  6/21 ─────────────────────────────</span>
+<span class="t-sel">&gt; <span class="t-bold" style="text-decoration:underline">kanso</span>_pearl.conf                  </span>
+  <span class="t-blue t-bold">kanso</span>-pearl-blue.tmTheme
+  claude-<span class="t-blue t-bold">kanso</span>-pearl.json
+  nvim-<span class="t-blue t-bold">kanso</span>.lua
+
+<span class="t-bblack"># ANSI 16 Swatch Test</span>
+<span class="t-bold">0</span> <span class="t-red">1:Red</span>  <span class="t-green">2:Grn</span>  <span class="t-yellow">3:Yel</span>  <span class="t-blue">4:Blu</span>
+<span class="t-mag">5:Mag</span>  <span class="t-cyan">6:Cyn</span>  <span>7:Wht</span>  <span class="t-bblack">8:Gry</span>
+<span class="t-bred">9:BRd</span> <span class="t-bgreen">10:BGn</span> <span class="t-byel">11:BYl</span> <span class="t-bblue">12:BBl</span>
+<span class="t-bmag">13:BMg</span> <span class="t-bcyan">14:BCy</span> <span class="t-bwhite">15:BWh</span>
+
+<span class="t-bblack"># Status Indicators</span>
+<span class="t-green">● ok</span>  <span class="t-yellow">▲ warn</span>  <span class="t-red">✖ fail</span>  <span class="t-cyan">◆ plan</span>
+<span class="t-bmag">★ skill</span>  <span class="t-blue">→ link</span>  <span class="t-bwhite">§ heading</span></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── 04 Color Usage Guide ──────────────────────────────────────── -->
+    <section id="guide">
+      <div class="sec-head">
+        <h2 class="sec-title"><span class="sec-num">04</span> Color Usage Guide &amp; Semantic Rules</h2>
+        <p class="sec-desc">How official <code>kanso.nvim</code> Pearl tokens map across terminal, editor, browser, and macOS</p>
+      </div>
+
+      <div class="guide-grid">
+        <!-- Blue Accent Progression -->
+        <div class="guide-card">
+          <h3>Official Pearl Blue Ladder</h3>
+          <div class="blue-ladder">
+            <div class="ladder-step" data-copy="#C7D7E0" data-var="--kp-search-bg" style="background:#C7D7E0; color:#22262D;">
+              <strong>1. pearlBlue1</strong>
+              <span>#C7D7E0 · Passive search, active tab</span>
+            </div>
+            <div class="ladder-step" data-copy="#9FB5C9" data-var="--kp-selection-bg" style="background:#9FB5C9; color:#22262D;">
+              <strong>2. pearlBlue3</strong>
+              <span>#9FB5C9 · Selection, fzf, Visual</span>
+            </div>
+            <div class="ladder-step" data-copy="#4D699B" data-var="--kp-accent" style="background:#4D699B; color:#F2F1EF;">
+              <strong>3. pearlBlue4</strong>
+              <span>#4D699B · Cursor, borders, links</span>
+            </div>
+          </div>
+          <ul class="guide-list">
+            <li>
+              <span class="dot-swatch" data-copy="#22262D" data-var="--kp-foreground" style="background:#22262D;"></span>
+              <div><span class="rule-title">Pair <code>pearlBlue3</code> (<code>#9FB5C9</code>) with <code>pearlBlack0</code> (<code>#22262D</code>).</span> <span class="rule-body">Achieves <strong>7.18:1 AAA</strong> contrast without resorting to off-palette pure black, while popping cleanly over both <code>#F2F1EF</code> (1.87:1) and unfocused <code>#E2E1DF</code> (1.62:1).</span></div>
+            </li>
+            <li>
+              <span class="dot-swatch" data-copy="#4D699B" data-var="--kp-accent" style="background:#4D699B;"></span>
+              <div><span class="rule-title">Use <code>pearlBlue4</code> (<code>#4D699B</code>) for text accents &amp; cursor.</span> <span class="rule-body">Hits <strong>4.88:1 AA</strong> both as blue ink on <code>#F2F1EF</code> and as the cursor block behind <code>pearlWhite0</code> (<code>#F2F1EF</code>) text.</span></div>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Surface & Depth Hierarchy -->
+        <div class="guide-card">
+          <h3>Surface &amp; Structural Hierarchy</h3>
+          <ul class="guide-list">
+            <li>
+              <span class="dot-swatch" data-copy="#F2F1EF" data-var="--kp-bg" style="background:#F2F1EF;"></span>
+              <div><span class="rule-title">Primary Canvas — <code>pearlWhite0</code> (<code>#F2F1EF</code>):</span> <span class="rule-body">Warm paper surface holding <code>pearlBlack0</code> ink at <strong>13.45:1 AAA</strong> with zero pure-white glare.</span></div>
+            </li>
+            <li>
+              <span class="dot-swatch" data-copy="#E2E1DF" data-var="--kp-unfocused" style="background:#E2E1DF;"></span>
+              <div><span class="rule-title">Recessed Surface — <code>pearlWhite1</code> (<code>#E2E1DF</code>):</span> <span class="rule-body">Unfocused Ghostty splits, Neovim <code>CursorLine</code>, sidebar/card fills, and Firefox frame chrome (<strong>11.62:1 AAA</strong>).</span></div>
+            </li>
+            <li>
+              <span class="dot-swatch" data-copy="#DDDDDB" data-var="--kp-border-subtle" style="background:#DDDDDB;"></span>
+              <div><span class="rule-title">Hairline Rules — <code>pearlWhite2</code> / <code>pearlWhite3</code>:</span> <span class="rule-body"><code>#DDDDDB</code> and <code>#CACAC7</code> separate toolbars and subtle UI panels without visual noise.</span></div>
+            </li>
+            <li>
+              <span class="dot-swatch" data-copy="#9F9F99" data-var="--kp-divider" style="background:#9F9F99;"></span>
+              <div><span class="rule-title">Structural Divider — <code>pearlGray4</code> (<code>#9F9F99</code>):</span> <span class="rule-body">1px Ghostty split dividers, inactive TUI borders (lazygit, fzf), and popup outlines (never body text: 2.36:1).</span></div>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Semantic Status Mapping -->
+        <div class="guide-card">
+          <h3>Semantic Status &amp; Terminal Roles</h3>
+          <ul class="guide-list">
+            <li>
+              <span class="dot-swatch" data-copy="#C84053" data-var="--kp-ansi-1" style="background:#C84053;"></span>
+              <div><span class="rule-title">Error / Destructive — <code>pearlRed</code> (<code>#C84053</code> · <code>#D7474B</code>):</span> <span class="rule-body">Failed exit <code>$</code>, unstaged/removed git lines, ripgrep matches, invalid syntax.</span></div>
+            </li>
+            <li>
+              <span class="dot-swatch" data-copy="#6F894E" data-var="--kp-ansi-2" style="background:#6F894E;"></span>
+              <div><span class="rule-title">Success / Additions — <code>pearlGreen</code> (<code>#6F894E</code> · <code>#6E915F</code>):</span> <span class="rule-body">Passing tests, staged additions, string literals (3.47:1 on canvas).</span></div>
+            </li>
+            <li>
+              <span class="dot-swatch" data-copy="#77713F" data-var="--kp-ansi-3" style="background:#77713F;"></span>
+              <div><span class="rule-title">Warning / Branch — <code>pearlYellow</code> (<code>#77713F</code> · <code>#836F4A</code>):</span> <span class="rule-body">Muted olive-ochre that remains legible on light paper (4.41:1). Used for git branch and headings.</span></div>
+            </li>
+            <li>
+              <span class="dot-swatch" data-copy="#597B75" data-var="--kp-ansi-6" style="background:#597B75;"></span>
+              <div><span class="rule-title">Info / Types / Plan — <code>pearlAqua</code> (<code>#597B75</code> · <code>#5E857A</code>):</span> <span class="rule-body">Cool mineral teal for types, classes, and planning indicators (4.12:1).</span></div>
+            </li>
+            <li>
+              <span class="dot-swatch" data-copy="#624C83" data-var="--kp-ansi-13" style="background:#624C83;"></span>
+              <div><span class="rule-title">Identity / Keywords — <code>pearlViolet4</code> (<code>#624C83</code> · <code>#B35B79</code>):</span> <span class="rule-body">High-contrast violet (6.46:1) for hostname in <code>prompt.zsh</code>, keywords, constants, and skills.</span></div>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Prompt & Tool Alignment -->
+        <div class="guide-card">
+          <h3>Dotfiles Ecosystem Alignment</h3>
+          <ul class="guide-list">
+            <li>
+              <span class="dot-swatch" data-copy="#9FB5C9" data-var="--kp-selection-bg" style="background:#9FB5C9;"></span>
+              <div><span class="rule-title">Unified Selection (<code>pearlBlue3</code> + <code>pearlBlack0</code>):</span> <span class="rule-body">Ghostty selection &amp; active search, Neovim <code>Visual</code> / <code>CurSearch</code> / <code>PmenuSel</code>, macOS <code>AppleHighlightColor</code>, <code>zle_highlight</code>, <code>fzf bg+</code>, Lazygit active line, Firefox highlights, and mpv console all use <code>#9FB5C9</code> + <code>#22262D</code>.</span></div>
+            </li>
+            <li>
+              <span class="dot-swatch" data-copy="#C7D7E0" data-var="--kp-search-bg" style="background:#C7D7E0;"></span>
+              <div><span class="rule-title">Unified Passive Wash (<code>pearlBlue1</code> + <code>pearlBlack0</code>):</span> <span class="rule-body">Ghostty <code>search-background</code>, Neovim <code>Search</code>, Lazygit cherry-picked/marked commits, and Firefox active tab all share <code>#C7D7E0</code>.</span></div>
+            </li>
+            <li>
+              <span class="dot-swatch" data-copy="#4D699B" data-var="--kp-accent" style="background:#4D699B;"></span>
+              <div><span class="rule-title">Zero Custom Hexes:</span> <span class="rule-body">Every hex across Ghostty, Neovim, zsh, Claude, Codex, Lazygit, Firefox, and mpv is verified against <code>kanso.nvim/lua/kanso/colors.lua</code>.</span></div>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Companion Ecosystem Swatches -->
+      <div class="eco-strip">
+        <div class="eco-head">
+          <strong>Additional Official <code>kanso.nvim</code> Pearl Tokens Used Across Dotfiles</strong>
+          <span>Shared by Firefox, Claude, Codex <code>.tmTheme</code>, and Neovim diffs</span>
+        </div>
+        <div class="eco-grid" id="eco-grid"></div>
+      </div>
+    </section>
+
+    <!-- ── 05 Contrast Matrix & Pair Tester ──────────────────────────── -->
+    <section id="contrast">
+      <div class="sec-head">
+        <h2 class="sec-title"><span class="sec-num">05</span> WCAG 2.1 Contrast Matrix &amp; Pair Tester</h2>
+        <p class="sec-desc">Exact luminance ratios across Ghostty surfaces · <code>AAA ≥ 7.0</code> · <code>AA ≥ 4.5</code> · <code>AA18 ≥ 3.0</code></p>
+      </div>
+
+      <div class="contrast-layout">
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Foreground</th>
+                <th>Canvas<br>#F2F1EF</th>
+                <th>Unfocused<br>#E2E1DF</th>
+                <th>Search<br>#C7D7E0</th>
+                <th>Selection<br>#9FB5C9</th>
+              </tr>
+            </thead>
+            <tbody id="contrast-tbody"></tbody>
+          </table>
+        </div>
+
+        <div class="tester">
+          <h3>Interactive Pair Tester</h3>
+          <div class="tester-preview" id="tester-preview">
+            <div class="tester-sample-lg">Kanso Pearl · Aa Bb 0123</div>
+            <div class="tester-sample-sm">anand@nemesis:~/code/dotfiles (master)<br>$ ghostty +show-config --theme=kanso_pearl</div>
+          </div>
+
+          <div class="tester-stats">
+            <div>
+              <div style="font-size:10px; color:var(--kp-subtle); text-transform:uppercase;">Contrast Ratio</div>
+              <div class="tester-ratio" id="tester-ratio">7.18:1</div>
+            </div>
+            <div class="tester-badges" id="tester-badges"></div>
+          </div>
+
+          <div class="picker-label">
+            <span>Foreground</span>
+            <span id="pick-fg-label">#22262D · pearlBlack0</span>
+          </div>
+          <div class="picker-grid" id="pick-fg"></div>
+
+          <div class="picker-label">
+            <span>Background</span>
+            <span id="pick-bg-label">#9FB5C9 · pearlBlue3</span>
+          </div>
+          <div class="picker-grid" id="pick-bg"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── 06 Config & Exportable Tokens ─────────────────────────────── -->
+    <section id="export">
+      <div class="sec-head">
+        <h2 class="sec-title"><span class="sec-num">06</span> Config Source &amp; Exportable Tokens</h2>
+        <p class="sec-desc">Verbatim <code>kanso_pearl.conf</code> plus ready-to-use CSS variables and JSON tokens</p>
+      </div>
+
+      <div class="export-box">
+        <div class="export-bar">
+          <div class="export-tabs" role="tablist">
+            <button class="export-tab active" type="button" role="tab" data-tab="ghostty">kanso_pearl.conf</button>
+            <button class="export-tab" type="button" role="tab" data-tab="css">CSS Variables</button>
+            <button class="export-tab" type="button" role="tab" data-tab="json">JSON Tokens</button>
+          </div>
+          <button class="ctrl-btn" type="button" id="btn-copy-code">Copy Snippet</button>
+        </div>
+
+<pre class="export-pre active" data-panel="ghostty"># Kanso Pearl with blue accents
+# https://github.com/webhooked/kanso.nvim
+
+palette = 0=#22262d
+palette = 1=#c84053
+palette = 2=#6f894e
+palette = 3=#77713f
+palette = 4=#4d699b
+palette = 5=#b35b79
+palette = 6=#597b75
+palette = 7=#22262d
+palette = 8=#6d6d69
+palette = 9=#d7474b
+palette = 10=#6e915f
+palette = 11=#836f4a
+palette = 12=#6693bf
+palette = 13=#624c83
+palette = 14=#5e857a
+palette = 15=#43436c
+background = #f2f1ef
+foreground = #22262d
+
+# Blue cursor and text selection (official kanso.nvim pearlBlue4 / pearlBlue3 / pearlBlue1)
+cursor-color = #4D699B
+cursor-text = #F2F1EF
+selection-background = #9FB5C9
+selection-foreground = #22262D
+split-divider-color = #9F9F99
+unfocused-split-fill = #E2E1DF
+search-background = #C7D7E0
+search-foreground = #22262D
+search-selected-background = #9FB5C9
+search-selected-foreground = #22262D</pre>
+
+<pre class="export-pre" data-panel="css">:root {
+  /* Kanso Pearl — Ghostty Chrome (official kanso.nvim) */
+  --kp-background: #F2F1EF;           /* pearlWhite0 */
+  --kp-unfocused-split-fill: #E2E1DF; /* pearlWhite1 */
+  --kp-split-divider: #9F9F99;        /* pearlGray4 */
+  --kp-foreground: #22262D;           /* pearlBlack0 */
+  --kp-cursor-color: #4D699B;         /* pearlBlue4 */
+  --kp-cursor-text: #F2F1EF;          /* pearlWhite0 */
+  --kp-selection-bg: #9FB5C9;         /* pearlBlue3 */
+  --kp-selection-fg: #22262D;         /* pearlBlack0 */
+  --kp-search-bg: #C7D7E0;            /* pearlBlue1 */
+  --kp-search-fg: #22262D;            /* pearlBlack0 */
+  --kp-search-selected-bg: #9FB5C9;   /* pearlBlue3 */
+  --kp-search-selected-fg: #22262D;   /* pearlBlack0 */
+
+  /* Kanso Pearl — ANSI 16 */
+  --kp-ansi-0: #22262D;  /* pearlBlack0 */
+  --kp-ansi-1: #C84053;  /* pearlRed */
+  --kp-ansi-2: #6F894E;  /* pearlGreen */
+  --kp-ansi-3: #77713F;  /* pearlYellow */
+  --kp-ansi-4: #4D699B;  /* pearlBlue4 */
+  --kp-ansi-5: #B35B79;  /* pearlPink */
+  --kp-ansi-6: #597B75;  /* pearlAqua */
+  --kp-ansi-7: #22262D;  /* pearlBlack0 */
+  --kp-ansi-8: #6D6D69;  /* pearlGray3 */
+  --kp-ansi-9: #D7474B;  /* pearlRed2 */
+  --kp-ansi-10: #6E915F; /* pearlGreen2 */
+  --kp-ansi-11: #836F4A; /* pearlYellow2 */
+  --kp-ansi-12: #6693BF; /* pearlTeal2 */
+  --kp-ansi-13: #624C83; /* pearlViolet4 */
+  --kp-ansi-14: #5E857A; /* pearlAqua2 */
+  --kp-ansi-15: #43436C; /* pearlBlack2 */
+}</pre>
+
+<pre class="export-pre" data-panel="json">{
+  "name": "Kanso Pearl",
+  "source": "kanso_pearl.conf",
+  "upstream": "https://github.com/webhooked/kanso.nvim",
+  "appearance": "light",
+  "chrome": {
+    "background": "#F2F1EF",
+    "foreground": "#22262D",
+    "cursorColor": "#4D699B",
+    "cursorText": "#F2F1EF",
+    "selectionBackground": "#9FB5C9",
+    "selectionForeground": "#22262D",
+    "splitDividerColor": "#9F9F99",
+    "unfocusedSplitFill": "#E2E1DF",
+    "searchBackground": "#C7D7E0",
+    "searchForeground": "#22262D",
+    "searchSelectedBackground": "#9FB5C9",
+    "searchSelectedForeground": "#22262D"
+  },
+  "palette": [
+    "#22262D", "#C84053", "#6F894E", "#77713F",
+    "#4D699B", "#B35B79", "#597B75", "#22262D",
+    "#6D6D69", "#D7474B", "#6E915F", "#836F4A",
+    "#6693BF", "#624C83", "#5E857A", "#43436C"
+  ]
+}</pre>
+      </div>
+    </section>
+
+    <footer>
+      <span>Kanso Pearl Palette &amp; Color Guide · Built strictly from <code>kanso_pearl.conf</code> &amp; <code>webhooked/kanso.nvim</code></span>
+      <span>Upstream source: <a href="https://github.com/webhooked/kanso.nvim" target="_blank" rel="noreferrer">webhooked/kanso.nvim</a></span>
+    </footer>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <span class="toast-chip" id="toast-chip"></span>
+    <span id="toast-msg">Copied #9FB5C9</span>
+  </div>
+
+  <script>
+    (() => {
+      // ── Color Utilities ──────────────────────────────────────────────
+      const hexToRgb = (hex) => {
+        const clean = hex.replace('#', '');
+        return [
+          parseInt(clean.slice(0, 2), 16),
+          parseInt(clean.slice(2, 4), 16),
+          parseInt(clean.slice(4, 6), 16),
+        ];
+      };
+
+      const rgbToHsl = ([r, g, b]) => {
+        r /= 255; g /= 255; b /= 255;
+        const max = Math.max(r, g, b), min = Math.min(r, g, b);
+        let h = 0, s = 0, l = (max + min) / 2;
+        if (max !== min) {
+          const d = max - min;
+          s = l > 0.5 ? d / (2 - max - min) : d / (max + min);
+          if (max === r) h = (g - b) / d + (g < b ? 6 : 0);
+          else if (max === g) h = (b - r) / d + 2;
+          else h = (r - g) / d + 4;
+          h /= 6;
+        }
+        return [Math.round(h * 360), Math.round(s * 100), Math.round(l * 100)];
+      };
+
+      const relLum = ([r, g, b]) => {
+        const ch = (v) => {
+          const s = v / 255;
+          return s <= 0.04045 ? s / 12.92 : Math.pow((s + 0.055) / 1.055, 2.4);
+        };
+        return 0.2126 * ch(r) + 0.7152 * ch(g) + 0.0722 * ch(b);
+      };
+
+      const contrast = (h1, h2) => {
+        const l1 = relLum(hexToRgb(h1));
+        const l2 = relLum(hexToRgb(h2));
+        return (Math.max(l1, l2) + 0.05) / (Math.min(l1, l2) + 0.05);
+      };
+
+      const bestInk = (bgHex) => contrast('#22262D', bgHex) >= contrast('#F2F1EF', bgHex) ? '#22262D' : '#F2F1EF';
+
+      const gradeOf = (ratio) => {
+        if (ratio >= 7) return { label: 'AAA', cls: 'aaa' };
+        if (ratio >= 4.5) return { label: 'AA', cls: 'aa' };
+        if (ratio >= 3) return { label: 'AA18', cls: 'lg' };
+        return { label: 'LOW', cls: 'low' };
+      };
+
+      const formatColor = (hex, cssVar, fmt) => {
+        const upper = hex.toUpperCase();
+        if (fmt === 'hex') return upper;
+        const rgb = hexToRgb(upper);
+        if (fmt === 'rgb') return `rgb(${rgb[0]}, ${rgb[1]}, ${rgb[2]})`;
+        if (fmt === 'hsl') {
+          const [h, s, l] = rgbToHsl(rgb);
+          return `hsl(${h}, ${s}%, ${l}%)`;
+        }
+        if (fmt === 'var') return cssVar ? `var(${cssVar})` : upper;
+        return upper;
+      };
+
+      // ── Theme Data (100% official kanso.nvim Pearl) ──────────────────
+      const CHROME = {
+        surfaces: [
+          {
+            name: 'Paper Canvas',
+            token: 'pearlWhite0',
+            hex: '#F2F1EF',
+            cssVar: '--kp-background',
+            keys: 'background · cursor-text',
+            sample: 'Primary terminal canvas & inverted cursor glyph',
+            chipInk: '#22262D',
+            ratioVs: '#22262D',
+            ratioLabel: 'vs ink'
+          },
+          {
+            name: 'Unfocused Stone',
+            token: 'pearlWhite1',
+            hex: '#E2E1DF',
+            cssVar: '--kp-unfocused-split-fill',
+            keys: 'unfocused-split-fill',
+            sample: 'Inactive Ghostty splits & CursorLine surface',
+            chipInk: '#22262D',
+            ratioVs: '#22262D',
+            ratioLabel: 'vs ink'
+          },
+          {
+            name: 'Split Divider',
+            token: 'pearlGray4',
+            hex: '#9F9F99',
+            cssVar: '--kp-split-divider',
+            keys: 'split-divider-color',
+            sample: '1px pane separator & inactive TUI borders',
+            chipInk: '#22262D',
+            ratioVs: '#F2F1EF',
+            ratioLabel: 'vs bg'
+          }
+        ],
+        ink: [
+          {
+            name: 'Charcoal Ink',
+            token: 'pearlBlack0',
+            hex: '#22262D',
+            cssVar: '--kp-foreground',
+            keys: 'foreground · selection-fg · search-fg · palette 0, 7',
+            sample: 'Primary typography & selected text ink everywhere',
+            chipInk: '#F2F1EF',
+            ratioVs: '#F2F1EF',
+            ratioLabel: 'vs bg'
+          },
+          {
+            name: 'Muted Ink',
+            token: 'pearlGray3',
+            hex: '#6D6D69',
+            cssVar: '--kp-ansi-8',
+            keys: 'palette 8 · comments · prompt punctuation',
+            sample: 'Secondary text, dim metadata & comments',
+            chipInk: '#F2F1EF',
+            ratioVs: '#F2F1EF',
+            ratioLabel: 'vs bg'
+          }
+        ],
+        accents: [
+          {
+            name: 'Anchor Blue',
+            token: 'pearlBlue4',
+            hex: '#4D699B',
+            cssVar: '--kp-cursor-color',
+            keys: 'cursor-color · palette 4',
+            sample: 'Block cursor, active borders, links & paths',
+            chipInk: '#F2F1EF',
+            ratioVs: '#F2F1EF',
+            ratioLabel: 'vs bg'
+          },
+          {
+            name: 'Selection Blue',
+            token: 'pearlBlue3',
+            hex: '#9FB5C9',
+            cssVar: '--kp-selection-bg',
+            keys: 'selection-background · search-selected-background',
+            sample: 'Active text selection, Visual, fzf & macOS highlight',
+            chipInk: '#22262D',
+            ratioVs: '#22262D',
+            ratioLabel: 'vs ink'
+          },
+          {
+            name: 'Search Wash',
+            token: 'pearlBlue1',
+            hex: '#C7D7E0',
+            cssVar: '--kp-search-bg',
+            keys: 'search-background',
+            sample: 'Passive search hits, active tab & marked commits',
+            chipInk: '#22262D',
+            ratioVs: '#22262D',
+            ratioLabel: 'vs ink'
+          }
+        ]
+      };
+
+      const ANSI = [
+        { slot: 0,  hue: 'Black',   tier: 'Normal', hex: '#22262D', role: 'pearlBlack0',  cssVar: '--kp-ansi-0' },
+        { slot: 1,  hue: 'Red',     tier: 'Normal', hex: '#C84053', role: 'pearlRed',     cssVar: '--kp-ansi-1' },
+        { slot: 2,  hue: 'Green',   tier: 'Normal', hex: '#6F894E', role: 'pearlGreen',   cssVar: '--kp-ansi-2' },
+        { slot: 3,  hue: 'Yellow',  tier: 'Normal', hex: '#77713F', role: 'pearlYellow',  cssVar: '--kp-ansi-3' },
+        { slot: 4,  hue: 'Blue',    tier: 'Normal', hex: '#4D699B', role: 'pearlBlue4',   cssVar: '--kp-ansi-4' },
+        { slot: 5,  hue: 'Magenta', tier: 'Normal', hex: '#B35B79', role: 'pearlPink',    cssVar: '--kp-ansi-5' },
+        { slot: 6,  hue: 'Cyan',    tier: 'Normal', hex: '#597B75', role: 'pearlAqua',    cssVar: '--kp-ansi-6' },
+        { slot: 7,  hue: 'White',   tier: 'Normal', hex: '#22262D', role: 'pearlBlack0',  cssVar: '--kp-ansi-7' },
+        { slot: 8,  hue: 'Black',   tier: 'Bright', hex: '#6D6D69', role: 'pearlGray3',   cssVar: '--kp-ansi-8' },
+        { slot: 9,  hue: 'Red',     tier: 'Bright', hex: '#D7474B', role: 'pearlRed2',    cssVar: '--kp-ansi-9' },
+        { slot: 10, hue: 'Green',   tier: 'Bright', hex: '#6E915F', role: 'pearlGreen2',  cssVar: '--kp-ansi-10' },
+        { slot: 11, hue: 'Yellow',  tier: 'Bright', hex: '#836F4A', role: 'pearlYellow2', cssVar: '--kp-ansi-11' },
+        { slot: 12, hue: 'Blue',    tier: 'Bright', hex: '#6693BF', role: 'pearlTeal2',   cssVar: '--kp-ansi-12' },
+        { slot: 13, hue: 'Magenta', tier: 'Bright', hex: '#624C83', role: 'pearlViolet4', cssVar: '--kp-ansi-13' },
+        { slot: 14, hue: 'Cyan',    tier: 'Bright', hex: '#5E857A', role: 'pearlAqua2',   cssVar: '--kp-ansi-14' },
+        { slot: 15, hue: 'White',   tier: 'Bright', hex: '#43436C', role: 'pearlBlack2',  cssVar: '--kp-ansi-15' },
+      ];
+
+      const ECOSYSTEM = [
+        { hex: '#DDDDDB', role: 'pearlWhite2 · borders',    cssVar: '--kp-border-subtle' },
+        { hex: '#CACAC7', role: 'pearlWhite3 · rules',      cssVar: '--kp-border-mid' },
+        { hex: '#5C6068', role: 'pearlGray2 · inactive tab',cssVar: '--kp-gray2' },
+        { hex: '#CC6D00', role: 'pearlOrange · params',     cssVar: '--kp-orange' },
+        { hex: '#B7D0AE', role: 'pearlGreen3 · diff add',   cssVar: '--kp-diff-add' },
+        { hex: '#D9A594', role: 'pearlRed4 · diff delete',  cssVar: '--kp-diff-rem' },
+      ];
+
+      // ── Copy Toast State ─────────────────────────────────────────────
+      let copyFormat = 'hex';
+      let toastTimer = null;
+      const toastEl = document.getElementById('toast');
+      const toastChip = document.getElementById('toast-chip');
+      const toastMsg = document.getElementById('toast-msg');
+
+      const showToast = (text, swatchHex) => {
+        toastMsg.textContent = text;
+        if (swatchHex) {
+          toastChip.style.display = 'inline-block';
+          toastChip.style.background = swatchHex;
+        } else {
+          toastChip.style.display = 'none';
+        }
+        toastEl.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toastEl.classList.remove('show'), 1900);
+      };
+
+      const copyText = async (text, swatchHex) => {
+        try {
+          await navigator.clipboard.writeText(text);
+        } catch {
+          const ta = document.createElement('textarea');
+          ta.value = text;
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand('copy');
+          ta.remove();
+        }
+        showToast(`Copied ${text}`, swatchHex);
+      };
+
+      const copySwatch = (hex, cssVar) => {
+        const val = formatColor(hex, cssVar, copyFormat);
+        copyText(val, hex);
+      };
+
+      document.querySelectorAll('.seg-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('.seg-btn').forEach((b) => b.classList.remove('active'));
+          btn.classList.add('active');
+          copyFormat = btn.dataset.fmt;
+        });
+      });
+
+      // ── Render Spectrum Ribbon ───────────────────────────────────────
+      const ribbonHexes = [
+        '#F2F1EF', '#E2E1DF', '#DDDDDB', '#9F9F99', '#6D6D69', '#22262D',
+        '#43436C', '#624C83', '#4D699B', '#6693BF', '#9FB5C9', '#C7D7E0',
+        '#597B75', '#6F894E', '#77713F', '#C84053'
+      ];
+      const spectrumEl = document.getElementById('spectrum-bar');
+      ribbonHexes.forEach((hx) => {
+        const sp = document.createElement('span');
+        sp.style.background = hx;
+        sp.title = `${hx} — click to copy`;
+        sp.addEventListener('click', () => copySwatch(hx, null));
+        spectrumEl.appendChild(sp);
+      });
+
+      // ── Render Section 01: Core Chrome Cards ─────────────────────────
+      const renderChromeCard = (item) => {
+        const rgb = hexToRgb(item.hex);
+        const hsl = rgbToHsl(rgb);
+        const r = contrast(item.hex, item.ratioVs);
+        const g = gradeOf(r);
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'swatch-card';
+        btn.innerHTML = `
+          <div class="swatch-chip" style="background:${item.hex}; color:${item.chipInk};">
+            <div class="chip-top">
+              <span class="chip-hex">${item.hex}</span>
+              <span class="chip-badge">${r.toFixed(2)}:1 ${item.ratioLabel} · ${g.label}</span>
+            </div>
+            <div class="chip-sample">${item.sample}</div>
+          </div>
+          <div class="swatch-meta">
+            <div class="swatch-name">
+              <span>${item.name}</span>
+              <span class="swatch-token">${item.token}</span>
+            </div>
+            <div class="swatch-keys">${item.keys}</div>
+            <div class="swatch-vals">
+              <span>rgb(${rgb.join(', ')})</span>
+              <span>hsl(${hsl[0]}°, ${hsl[1]}%, ${hsl[2]}%)</span>
+            </div>
+          </div>
+        `;
+        btn.addEventListener('click', () => copySwatch(item.hex, item.cssVar));
+        return btn;
+      };
+
+      CHROME.surfaces.forEach((c) => document.getElementById('group-surfaces').appendChild(renderChromeCard(c)));
+      CHROME.ink.forEach((c) => document.getElementById('group-ink').appendChild(renderChromeCard(c)));
+      CHROME.accents.forEach((c) => document.getElementById('group-accents').appendChild(renderChromeCard(c)));
+
+      // ── Render Section 02: ANSI 16 Grid ──────────────────────────────
+      const ansiGrid = document.getElementById('ansi-grid');
+      const renderAnsiTile = (entry) => {
+        const ink = bestInk(entry.hex);
+        const ratio = contrast(entry.hex, '#F2F1EF');
+        const g = gradeOf(ratio);
+        const slotStr = String(entry.slot).padStart(2, '0');
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'ansi-tile';
+        btn.innerHTML = `
+          <div class="ansi-color" style="background:${entry.hex}; color:${ink};">
+            <div class="ansi-slot">
+              <span>${slotStr}</span>
+              <span>${entry.tier === 'Bright' ? 'BRT' : 'NRM'}</span>
+            </div>
+            <div class="ansi-aa">Aa</div>
+          </div>
+          <div class="ansi-info">
+            <span class="ansi-hex">${entry.hex}</span>
+            <span class="ansi-role" title="${entry.role}">${entry.role}</span>
+            <span class="ansi-ratio">
+              <span>${ratio.toFixed(2)}:1</span>
+              <span class="grade ${g.cls}">${g.label}</span>
+            </span>
+          </div>
+        `;
+        btn.addEventListener('click', () => copySwatch(entry.hex, entry.cssVar));
+        return btn;
+      };
+
+      for (let i = 0; i < 8; i++) {
+        const col = document.createElement('div');
+        col.className = 'ansi-col';
+        const head = document.createElement('div');
+        head.className = 'ansi-hue-head';
+        head.textContent = ANSI[i].hue;
+        col.appendChild(head);
+        col.appendChild(renderAnsiTile(ANSI[i]));
+        col.appendChild(renderAnsiTile(ANSI[i + 8]));
+        ansiGrid.appendChild(col);
+      }
+
+      // ── Render Companion Ecosystem Chips ─────────────────────────────
+      const ecoGrid = document.getElementById('eco-grid');
+      ECOSYSTEM.forEach((item) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'eco-chip';
+        btn.innerHTML = `
+          <div class="eco-color" style="background:${item.hex};"></div>
+          <div class="eco-meta">
+            <span class="eco-hex">${item.hex}</span>
+            <span class="eco-role">${item.role}</span>
+          </div>
+        `;
+        btn.addEventListener('click', () => copySwatch(item.hex, item.cssVar));
+        ecoGrid.appendChild(btn);
+      });
+
+      document.querySelectorAll('[data-copy]').forEach((el) => {
+        el.addEventListener('click', () => copySwatch(el.dataset.copy, el.dataset.var || null));
+      });
+
+      // ── Section 03: Live Ghostty Interactions ────────────────────────
+      const paneLeft = document.getElementById('pane-left');
+      const paneRight = document.getElementById('pane-right');
+      const tagLeft = document.getElementById('tag-left');
+      const tagRight = document.getElementById('tag-right');
+      const winEl = document.getElementById('ghostty-window');
+      const sigilEl = document.getElementById('prompt-sigil');
+
+      const setFocusedPane = (side) => {
+        const leftActive = side === 'left';
+        paneLeft.classList.toggle('unfocused', !leftActive);
+        paneRight.classList.toggle('unfocused', leftActive);
+        tagLeft.textContent = leftActive ? 'Focused · #F2F1EF' : 'Unfocused · #E2E1DF';
+        tagRight.textContent = leftActive ? 'Unfocused · #E2E1DF' : 'Focused · #F2F1EF';
+      };
+
+      paneLeft.addEventListener('click', () => setFocusedPane('left'));
+      paneRight.addEventListener('click', () => setFocusedPane('right'));
+      paneLeft.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); setFocusedPane('left'); } });
+      paneRight.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); setFocusedPane('right'); } });
+
+      document.getElementById('btn-swap-focus').addEventListener('click', () => {
+        setFocusedPane(paneLeft.classList.contains('unfocused') ? 'left' : 'right');
+      });
+
+      const btnSearch = document.getElementById('btn-toggle-search');
+      btnSearch.addEventListener('click', () => {
+        const active = winEl.classList.toggle('show-search');
+        btnSearch.classList.toggle('active', active);
+      });
+
+      const btnFail = document.getElementById('btn-toggle-fail');
+      btnFail.addEventListener('click', () => {
+        const failed = btnFail.classList.toggle('active');
+        sigilEl.style.color = failed ? '#C84053' : '';
+        sigilEl.style.fontWeight = failed ? '700' : '';
+      });
+
+      // ── Section 05: Contrast Matrix & Pair Tester ────────────────────
+      const matrixRows = [
+        { label: 'pearlBlack0 (fg / p0, p7)', hex: '#22262D' },
+        { label: 'pearlBlack2 (p15)',         hex: '#43436C' },
+        { label: 'pearlViolet4 (p13)',        hex: '#624C83' },
+        { label: 'pearlBlue4 (p4 / cursor)',  hex: '#4D699B' },
+        { label: 'pearlGray3 (p8)',           hex: '#6D6D69' },
+        { label: 'pearlYellow (p3)',          hex: '#77713F' },
+        { label: 'pearlRed (p1)',             hex: '#C84053' },
+        { label: 'pearlYellow2 (p11)',        hex: '#836F4A' },
+        { label: 'pearlAqua (p6)',            hex: '#597B75' },
+        { label: 'pearlPink (p5)',            hex: '#B35B79' },
+        { label: 'pearlRed2 (p9)',            hex: '#D7474B' },
+        { label: 'pearlAqua2 (p14)',          hex: '#5E857A' },
+        { label: 'pearlGreen (p2)',           hex: '#6F894E' },
+        { label: 'pearlGreen2 (p10)',         hex: '#6E915F' },
+        { label: 'pearlTeal2 (p12)',          hex: '#6693BF' },
+      ];
+
+      const surfaceBgs = ['#F2F1EF', '#E2E1DF', '#C7D7E0', '#9FB5C9'];
+      const tbody = document.getElementById('contrast-tbody');
+
+      matrixRows.forEach((row) => {
+        const tr = document.createElement('tr');
+        let html = `<td><span class="td-swatch"><span class="mini-sq" style="background:${row.hex}"></span>${row.label}</span></td>`;
+        surfaceBgs.forEach((bg) => {
+          const r = contrast(row.hex, bg);
+          const g = gradeOf(r);
+          html += `<td><span class="ratio-cell">${r.toFixed(2)}:1 <span class="grade ${g.cls}">${g.label}</span></span></td>`;
+        });
+        tr.innerHTML = html;
+        tbody.appendChild(tr);
+      });
+
+      // Pair Tester Pickers (default to pearlBlack0 on pearlBlue3)
+      const allPickColors = [
+        { hex: '#F2F1EF', name: 'pearlWhite0 (bg)' },
+        { hex: '#E2E1DF', name: 'pearlWhite1 (unfocused)' },
+        { hex: '#DDDDDB', name: 'pearlWhite2 (border)' },
+        { hex: '#9F9F99', name: 'pearlGray4 (divider)' },
+        { hex: '#C7D7E0', name: 'pearlBlue1 (search)' },
+        { hex: '#9FB5C9', name: 'pearlBlue3 (selection)' },
+        { hex: '#6693BF', name: 'pearlTeal2 (p12)' },
+        { hex: '#4D699B', name: 'pearlBlue4 (cursor/p4)' },
+        { hex: '#22262D', name: 'pearlBlack0 (fg/p0)' },
+        { hex: '#C84053', name: 'pearlRed (p1)' },
+        { hex: '#D7474B', name: 'pearlRed2 (p9)' },
+        { hex: '#6F894E', name: 'pearlGreen (p2)' },
+        { hex: '#6E915F', name: 'pearlGreen2 (p10)' },
+        { hex: '#77713F', name: 'pearlYellow (p3)' },
+        { hex: '#836F4A', name: 'pearlYellow2 (p11)' },
+        { hex: '#B35B79', name: 'pearlPink (p5)' },
+        { hex: '#624C83', name: 'pearlViolet4 (p13)' },
+        { hex: '#597B75', name: 'pearlAqua (p6)' },
+        { hex: '#5E857A', name: 'pearlAqua2 (p14)' },
+        { hex: '#6D6D69', name: 'pearlGray3 (p8)' },
+        { hex: '#43436C', name: 'pearlBlack2 (p15)' },
+      ];
+
+      let pickFg = allPickColors[8]; // #22262D pearlBlack0
+      let pickBg = allPickColors[5]; // #9FB5C9 pearlBlue3
+
+      const previewEl = document.getElementById('tester-preview');
+      const ratioEl = document.getElementById('tester-ratio');
+      const badgesEl = document.getElementById('tester-badges');
+      const fgLabelEl = document.getElementById('pick-fg-label');
+      const bgLabelEl = document.getElementById('pick-bg-label');
+      const fgGridEl = document.getElementById('pick-fg');
+      const bgGridEl = document.getElementById('pick-bg');
+
+      const updateTester = () => {
+        previewEl.style.color = pickFg.hex;
+        previewEl.style.background = pickBg.hex;
+        fgLabelEl.textContent = `${pickFg.hex} · ${pickFg.name}`;
+        bgLabelEl.textContent = `${pickBg.hex} · ${pickBg.name}`;
+
+        const r = contrast(pickFg.hex, pickBg.hex);
+        ratioEl.textContent = `${r.toFixed(2)}:1`;
+        badgesEl.innerHTML = [
+          { name: 'AA Large', ok: r >= 3.0 },
+          { name: 'AA Text',  ok: r >= 4.5 },
+          { name: 'AAA',      ok: r >= 7.0 },
+        ].map((b) => `<span class="grade ${b.ok ? 'aaa' : 'low'}">${b.ok ? '✓' : '✕'} ${b.name}</span>`).join('');
+
+        fgGridEl.querySelectorAll('.pick-dot').forEach((d) => d.classList.toggle('selected', d.dataset.hex === pickFg.hex));
+        bgGridEl.querySelectorAll('.pick-dot').forEach((d) => d.classList.toggle('selected', d.dataset.hex === pickBg.hex));
+      };
+
+      const buildPicker = (container, onSelect) => {
+        allPickColors.forEach((c) => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'pick-dot';
+          btn.dataset.hex = c.hex;
+          btn.style.background = c.hex;
+          btn.title = `${c.hex} (${c.name})`;
+          btn.addEventListener('click', () => {
+            onSelect(c);
+            updateTester();
+          });
+          container.appendChild(btn);
+        });
+      };
+
+      buildPicker(fgGridEl, (c) => { pickFg = c; });
+      buildPicker(bgGridEl, (c) => { pickBg = c; });
+      updateTester();
+
+      // ── Section 06: Export Code Tabs ─────────────────────────────────
+      let activeTab = 'ghostty';
+      document.querySelectorAll('.export-tab').forEach((tab) => {
+        tab.addEventListener('click', () => {
+          activeTab = tab.dataset.tab;
+          document.querySelectorAll('.export-tab').forEach((t) => t.classList.toggle('active', t === tab));
+          document.querySelectorAll('.export-pre').forEach((p) => p.classList.toggle('active', p.dataset.panel === activeTab));
+        });
+      });
+
+      document.getElementById('btn-copy-code').addEventListener('click', () => {
+        const panel = document.querySelector(`.export-pre[data-panel="${activeTab}"]`);
+        if (panel) copyText(panel.textContent, null);
+      });
+    })();
+  </script>
+</body>
+</html>
